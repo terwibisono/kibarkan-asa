@@ -90,8 +90,8 @@ section[id],.span[id]{scroll-margin-top:78px}
 .m-closeimg{min-height:520px!important;order:2}
 .m-only{display:inline}
 .navtoggle{display:inline-flex}
-.navlinks{display:none!important}
-.navlinks.open{display:flex!important;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch!important;gap:0!important;background:rgba(14,21,48,0.98);padding:6px 22px 14px;border-bottom:1px solid rgba(255,255,255,0.1);box-shadow:0 18px 40px rgba(0,0,0,.4)}
+.navlinks{display:flex!important;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch!important;gap:0!important;background:rgba(14,21,48,0.98);padding:6px 22px 14px;border-bottom:1px solid rgba(255,255,255,0.1);box-shadow:0 18px 40px rgba(0,0,0,.4);opacity:0;visibility:hidden;transform:translateY(-10px);pointer-events:none;transition:opacity .22s ease,transform .22s ease,visibility 0s linear .22s}
+.navlinks.open{opacity:1;visibility:visible;transform:none;pointer-events:auto;transition:opacity .22s ease,transform .22s ease}
 .navlinks.open a.l{padding:14px 0;font-size:17px;border-bottom:1px solid rgba(255,255,255,0.08)}
 .navlinks.open a.l:last-child{border-bottom:0}
 .herohead{font-size:34px!important}
@@ -142,6 +142,13 @@ section[id],.span[id]{scroll-margin-top:78px}
 .drift{animation:drift linear both;animation-timeline:view()}
 }
 }
+@media (max-width:760px){
+header{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;background:rgba(14,21,48,0.97)!important}
+.rvx,.rvr{animation-name:fadein!important}
+}
+@media (prefers-reduced-motion:reduce){
+.navlinks{transition:none!important}
+}
 
 </style>
 
@@ -154,7 +161,7 @@ section[id],.span[id]{scroll-margin-top:78px}
 <header style="position: sticky; top: 0; z-index: 50; background: rgba(14,21,48,0.86); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid rgba(255,255,255,0.08)">
 <div class="prog" aria-hidden="true"></div>
 <div class="nav" style="max-width: 1280px; margin: 0 auto; padding: 10px 32px; display: flex; align-items: center; justify-content: space-between; gap: 16px">
-<a href="#beranda" aria-label="Kibarkan Asa, beranda"><img src="assets/img-01.png" alt="Kibarkan Asa" style="height: 38px; width: auto; display: block"></a>
+<a href="#beranda" aria-label="Kibarkan Asa, beranda"><img decoding="async" src="assets/img-01.png" alt="Kibarkan Asa" style="height: 38px; width: auto; display: block"></a>
 <nav id="navlinks" class="navlinks" aria-label="Navigasi utama" style="display: flex; align-items: center; gap: 28px; font-weight: 500; font-size: 15px">
 <a class="l" href="#tentang">Tentang</a>
 <a class="l" href="#awal">Awal mula</a>
@@ -173,7 +180,7 @@ section[id],.span[id]{scroll-margin-top:78px}
 <div aria-hidden="true" style="position: absolute; inset: 0; background: radial-gradient(45% 50% at 12% 110%, rgba(150,16,28,0.9) 0%, rgba(150,16,28,0) 72%), linear-gradient(180deg, #141C36 0%, #0E1530 100%)"></div>
 <div class="hatch" aria-hidden="true" style="position: absolute; inset: 0"></div>
 <div class="after m-after" style="position: absolute; top: 0; bottom: 0; right: 0; width: 58%; clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%); overflow: hidden">
-<img class="kb" src="assets/img-02.jpg" alt="Seorang ibu warga Desa Sipitu Huta menggendong anaknya" style="width: 100%; height: 100%; object-fit: cover; object-position: 62% 18%; display: block">
+<img loading="lazy" decoding="async" class="kb" src="assets/img-02.webp" alt="Seorang ibu warga Desa Sipitu Huta menggendong anaknya" style="width: 100%; height: 100%; object-fit: cover; object-position: 62% 18%; display: block">
 <div class="m-hide" aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(90deg, #0E1530 0%, rgba(14,21,48,0.75) 14%, rgba(14,21,48,0) 36%)"></div>
 <div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(14,21,48,0) 65%, rgba(14,21,48,0.7) 100%)"></div>
 </div>
@@ -210,10 +217,10 @@ section[id],.span[id]{scroll-margin-top:78px}
 <div style="position: relative">
 <div aria-hidden="true" style="position: absolute; inset: 22px -22px -22px 22px; background: #E3202A"></div>
 <div aria-hidden="true" style="position: absolute; inset: -14px 34px 34px -14px; border: 3px solid #1F4FD8"></div>
-<img class="rvx" src="assets/img-03.jpg" alt="Tim Kibarkan Asa bersama warga di lokasi proyek" style="position: relative; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block">
+<img loading="lazy" decoding="async" class="rvx" src="assets/img-03.webp" alt="Tim Kibarkan Asa bersama warga di lokasi proyek" style="position: relative; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block">
 </div>
 <div>
-<img src="assets/img-04.png" alt="" style="height: 48px; width: auto; display: block; margin-bottom: 26px">
+<img loading="lazy" decoding="async" src="assets/img-04.png" alt="" style="height: 48px; width: auto; display: block; margin-bottom: 26px">
 <p class="rv" style="margin: 0 0 18px; font-size: 18px; line-height: 1.75">Kibarkan Asa adalah sebuah komunitas sosial yang terbentuk pada tahun 2019 oleh 20 orang pemuda di Medan, Sumatera Utara.</p>
 <p class="rv" style="margin: 0 0 18px; font-size: 18px; line-height: 1.75">Kibarkan Asa memiliki tekad untuk dapat menyelesaikan masalah sosial di sekitar <b>Sumatera Utara</b>, seperti pendidikan, kesehatan, infrastruktur, dan lainnya.</p>
 <p class="rv" style="margin: 0; font-size: 18px; line-height: 1.75">Terbentuk sejak akhir 2019, Kibarkan Asa telah berhasil menyelesaikan proyek sosial pertamanya, yaitu <b>“Jembatan Merdeka”</b>, pada tahun 2020.</p>
@@ -257,7 +264,7 @@ section[id],.span[id]{scroll-margin-top:78px}
 </div>
 </div>
 <div style="position: relative; margin-top: 64px; overflow: hidden">
-<img class="rvx m-h300" src="assets/img-05.jpg" alt="Warga menunggu di atas rakit bambu di tepi Sungai Sei Ular" style="width: 100%; height: 600px; object-fit: cover; object-position: center 40%; display: block">
+<img loading="lazy" decoding="async" class="rvx m-h300" src="assets/img-05.webp" alt="Warga menunggu di atas rakit bambu di tepi Sungai Sei Ular" style="width: 100%; height: 600px; object-fit: cover; object-position: center 40%; display: block">
 <div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(18,18,22,0) 55%, #121216 100%)"></div>
 <div class="wm sx outline wm-river" aria-hidden="true" style="position: absolute; left: 0; bottom: 10px; white-space: nowrap; font-size: clamp(64px, 11vw, 170px); -webkit-text-stroke: 2px rgba(255,255,255,0.5)"><span class="m-hide">Sungai Sei Ular · Sungai Sei Ular</span><span class="m-only">Sei Ular</span></div>
 </div>
@@ -272,11 +279,11 @@ section[id],.span[id]{scroll-margin-top:78px}
 
 <div class="m-1col" style="display: grid; grid-template-columns: 1.25fr 1fr; gap: 56px; margin-top: 96px; align-items: start">
 <figure class="rv" style="margin: 0">
-<img class="rvx" src="assets/img-06.jpg" alt="Anak-anak merangkak naik dari rakit ke tepi sungai" style="width: 100%; aspect-ratio: 16 / 10; object-fit: cover; display: block">
+<img loading="lazy" decoding="async" class="rvx" src="assets/img-06.webp" alt="Anak-anak merangkak naik dari rakit ke tepi sungai" style="width: 100%; aspect-ratio: 16 / 10; object-fit: cover; display: block">
 <figcaption style="margin-top: 22px"><div style="font-size: 26px; font-weight: 800; line-height: 1.2">Jika hujan deras, sekolah terpaksa libur</div><p style="margin: 10px 0 0; font-size: 16px; line-height: 1.7; color: #C9CDD6">Anak-anak sekolah terpaksa bolos sekolah jika air sungai naik akibat hujan deras.</p></figcaption>
 </figure>
 <figure class="rv m-nooff" style="margin: 140px 0 0">
-<img class="rvr" src="assets/img-07.jpg" alt="Ibu-ibu mendampingi anak berjalan menuju sungai" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block">
+<img loading="lazy" decoding="async" class="rvr" src="assets/img-07.webp" alt="Ibu-ibu mendampingi anak berjalan menuju sungai" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block">
 <figcaption style="margin-top: 22px"><div style="font-size: 26px; font-weight: 800; line-height: 1.2">Harus didampingi orang dewasa</div><p style="margin: 10px 0 0; font-size: 16px; line-height: 1.7; color: #C9CDD6">Anak-anak sekolah harus menunggu untuk didampingi orangtuanya atau warga sekitar untuk menyeberangi sungai.</p></figcaption>
 </figure>
 </div>
@@ -302,7 +309,7 @@ section[id],.span[id]{scroll-margin-top:78px}
 </div>
 </div>
 <figure class="rv" style="margin: 0; position: relative">
-<img class="rvr" src="assets/img-08.jpg" alt="Siswa berseragam merah putih menyeberang Jembatan Merdeka" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; border: 6px solid #FFFFFF; box-sizing: border-box">
+<img loading="lazy" decoding="async" class="rvr" src="assets/img-08.webp" alt="Siswa berseragam merah putih menyeberang Jembatan Merdeka" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; border: 6px solid #FFFFFF; box-sizing: border-box">
 <figcaption style="margin-top: 12px; font-size: 15px; font-weight: 600; color: #FFFFFF">Sesudah: Jembatan Merdeka, 2020</figcaption>
 </figure>
 </div>
@@ -333,7 +340,7 @@ section[id],.span[id]{scroll-margin-top:78px}
 <div style="display: flex; flex-direction: column; gap: 14px">
 
 <div class="m-row rv" style="position: relative; min-height: 220px; background: #111114; overflow: hidden; display: flex; align-items: stretch">
-<img src="assets/img-09.jpg" alt="Anak-anak di Jembatan Merdeka" class="m-full rvr" style="position: absolute; top: 0; right: 0; width: 66%; height: 100%; object-fit: cover; object-position: center 30%">
+<img loading="lazy" decoding="async" src="assets/img-09.webp" alt="Anak-anak di Jembatan Merdeka" class="m-full rvr" style="position: absolute; top: 0; right: 0; width: 66%; height: 100%; object-fit: cover; object-position: center 30%">
 <div style="position: absolute; inset: 0; background: linear-gradient(90deg, #111114 0%, #111114 32%, rgba(17,17,20,0.55) 52%, rgba(17,17,20,0.15) 70%, rgba(17,17,20,0.85) 100%)"></div>
 <div style="position: relative; flex: 1 1 auto; display: flex; flex-direction: column; justify-content: space-between; min-width: 0">
 <div style="padding: 30px 32px 16px">
@@ -352,7 +359,7 @@ section[id],.span[id]{scroll-margin-top:78px}
 </div>
 
 <div class="m-row rv" style="position: relative; min-height: 220px; background: #111114; overflow: hidden; display: flex; align-items: stretch">
-<img src="assets/img-10.jpg" alt="Warga berjalan di Jembatan Harapan" class="m-full rvr" style="position: absolute; top: 0; right: 0; width: 66%; height: 100%; object-fit: cover; object-position: center 30%">
+<img loading="lazy" decoding="async" src="assets/img-10.webp" alt="Warga berjalan di Jembatan Harapan" class="m-full rvr" style="position: absolute; top: 0; right: 0; width: 66%; height: 100%; object-fit: cover; object-position: center 30%">
 <div style="position: absolute; inset: 0; background: linear-gradient(90deg, #111114 0%, #111114 32%, rgba(17,17,20,0.55) 52%, rgba(17,17,20,0.15) 70%, rgba(17,17,20,0.85) 100%)"></div>
 <div style="position: relative; flex: 1 1 auto; display: flex; flex-direction: column; justify-content: space-between; min-width: 0">
 <div style="padding: 30px 32px 16px">
@@ -371,7 +378,7 @@ section[id],.span[id]{scroll-margin-top:78px}
 </div>
 
 <div class="m-row rv" style="position: relative; min-height: 220px; background: #111114; overflow: hidden; display: flex; align-items: stretch">
-<img src="assets/img-11.jpg" alt="Relawan membagikan bantuan kepada warga di pinggir jalan Medan" class="m-full rvr" style="position: absolute; top: 0; right: 0; width: 66%; height: 100%; object-fit: cover; object-position: center 40%">
+<img loading="lazy" decoding="async" src="assets/img-11.webp" alt="Relawan membagikan bantuan kepada warga di pinggir jalan Medan" class="m-full rvr" style="position: absolute; top: 0; right: 0; width: 66%; height: 100%; object-fit: cover; object-position: center 40%">
 <div style="position: absolute; inset: 0; background: linear-gradient(90deg, #111114 0%, #111114 32%, rgba(17,17,20,0.55) 52%, rgba(17,17,20,0.15) 70%, rgba(17,17,20,0.85) 100%)"></div>
 <div style="position: relative; flex: 1 1 auto; display: flex; flex-direction: column; justify-content: space-between; min-width: 0">
 <div style="padding: 30px 32px 16px">
@@ -390,7 +397,7 @@ section[id],.span[id]{scroll-margin-top:78px}
 </div>
 
 <div class="m-row rv" style="position: relative; min-height: 220px; background: #111114; overflow: hidden; display: flex; align-items: stretch">
-<img src="assets/img-12.jpg" alt="Spanduk terima kasih di Jembatan Perjuangan" class="m-full rvr" style="position: absolute; top: 0; right: 0; width: 66%; height: 100%; object-fit: cover; object-position: center 45%">
+<img loading="lazy" decoding="async" src="assets/img-12.webp" alt="Spanduk terima kasih di Jembatan Perjuangan" class="m-full rvr" style="position: absolute; top: 0; right: 0; width: 66%; height: 100%; object-fit: cover; object-position: center 45%">
 <div style="position: absolute; inset: 0; background: linear-gradient(90deg, #111114 0%, #111114 32%, rgba(17,17,20,0.55) 52%, rgba(17,17,20,0.15) 70%, rgba(17,17,20,0.85) 100%)"></div>
 <div style="position: relative; flex: 1 1 auto; display: flex; flex-direction: column; justify-content: space-between; min-width: 0">
 <div style="padding: 30px 32px 16px">
@@ -409,7 +416,7 @@ section[id],.span[id]{scroll-margin-top:78px}
 </div>
 
 <div class="m-row rv" style="position: relative; min-height: 220px; background: #111114; overflow: hidden; display: flex; align-items: stretch">
-<img src="assets/img-13.jpg" alt="Warga menyeberang Jembatan Pendidikan" class="m-full rvr" style="position: absolute; top: 0; right: 0; width: 66%; height: 100%; object-fit: cover; object-position: center 40%">
+<img loading="lazy" decoding="async" src="assets/img-13.webp" alt="Warga menyeberang Jembatan Pendidikan" class="m-full rvr" style="position: absolute; top: 0; right: 0; width: 66%; height: 100%; object-fit: cover; object-position: center 40%">
 <div style="position: absolute; inset: 0; background: linear-gradient(90deg, #111114 0%, #111114 32%, rgba(17,17,20,0.55) 52%, rgba(17,17,20,0.15) 70%, rgba(17,17,20,0.85) 100%)"></div>
 <div style="position: relative; flex: 1 1 auto; display: flex; flex-direction: column; justify-content: space-between; min-width: 0">
 <div style="padding: 30px 32px 16px">
@@ -428,7 +435,7 @@ section[id],.span[id]{scroll-margin-top:78px}
 </div>
 
 <div class="m-row rv" style="position: relative; min-height: 220px; background: #111114; overflow: hidden; display: flex; align-items: stretch">
-<img src="assets/img-14.jpg" alt="Jembatan Syukur dari udara melintasi sungai" class="m-full rvr" style="position: absolute; top: 0; right: 0; width: 66%; height: 100%; object-fit: cover; object-position: center 55%">
+<img loading="lazy" decoding="async" src="assets/img-14.webp" alt="Jembatan Syukur dari udara melintasi sungai" class="m-full rvr" style="position: absolute; top: 0; right: 0; width: 66%; height: 100%; object-fit: cover; object-position: center 55%">
 <div style="position: absolute; inset: 0; background: linear-gradient(90deg, #111114 0%, #111114 32%, rgba(17,17,20,0.55) 52%, rgba(17,17,20,0.15) 70%, rgba(17,17,20,0.85) 100%)"></div>
 <div style="position: relative; flex: 1 1 auto; display: flex; flex-direction: column; justify-content: space-between; min-width: 0">
 <div style="padding: 30px 32px 16px">
@@ -483,7 +490,7 @@ section[id],.span[id]{scroll-margin-top:78px}
 </div>
 </div>
 <div class="m-h320 m-auto" style="flex: 1 1 380px; min-width: 0; position: relative; min-height: 600px">
-<img class="bw rvr" src="assets/img-10.jpg" alt="Seorang ibu berjalan di Jembatan Harapan, Desa Sipitu Huta" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%">
+<img loading="lazy" decoding="async" class="bw rvr" src="assets/img-10.webp" alt="Seorang ibu berjalan di Jembatan Harapan, Desa Sipitu Huta" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%">
 <div style="position: absolute; inset: 0; background: linear-gradient(90deg, #E3202A 0%, rgba(227,32,42,0) 40%)"></div>
 <svg width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" style="position: absolute; right: 32px; top: 40px"><path d="M10 10 A60 60 0 0 1 70 70" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round"></path><path d="M12 30 A38 38 0 0 1 50 68" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round"></path></svg>
 <span style="position: absolute; left: 24px; bottom: 28px; display: inline-block; background: #1F5FC4; padding: 8px 20px; transform: skewX(-12deg)"><span style="display: inline-block; transform: skewX(12deg); font-size: 16px; font-weight: 600">Berawal dari media sosial</span></span>
@@ -505,7 +512,7 @@ section[id],.span[id]{scroll-margin-top:78px}
 </div>
 <div class="m-full m-auto" style="flex: 0 0 440px; position: relative">
 <div aria-hidden="true" style="position: absolute; inset: 18px -18px -18px 18px; border: 3px solid #F28C28; border-radius: 28px 4px 28px 4px"></div>
-<img class="rvx m-h360" src="assets/img-15.jpg" alt="Guru dan siswa menyeberangi Jembatan Pendidikan" style="position: relative; width: 100%; height: 520px; object-fit: cover; object-position: center 35%; display: block; border-radius: 28px 4px 28px 4px">
+<img loading="lazy" decoding="async" class="rvx m-h360" src="assets/img-15.webp" alt="Guru dan siswa menyeberangi Jembatan Pendidikan" style="position: relative; width: 100%; height: 520px; object-fit: cover; object-position: center 35%; display: block; border-radius: 28px 4px 28px 4px">
 </div>
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 14px; margin-top: 72px">
@@ -523,14 +530,14 @@ section[id],.span[id]{scroll-margin-top:78px}
 <div style="flex: 1 1 420px; min-width: 0">
 <h3 style="margin: 0 0 14px; font-weight: 700; font-size: 26px">Sebelum &amp; sesudah</h3>
 <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px">
-<img src="assets/img-16.jpg" alt="Jalan setapak menuju sungai sebelum ada jembatan" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block">
-<img src="assets/img-17.jpg" alt="Getek untuk menyeberangi sungai" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block">
-<img src="assets/img-18.jpg" alt="Warga menyeberang dengan getek di sungai yang keruh" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block">
+<img loading="lazy" decoding="async" src="assets/img-16.webp" alt="Jalan setapak menuju sungai sebelum ada jembatan" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block">
+<img loading="lazy" decoding="async" src="assets/img-17.webp" alt="Getek untuk menyeberangi sungai" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block">
+<img loading="lazy" decoding="async" src="assets/img-18.webp" alt="Warga menyeberang dengan getek di sungai yang keruh" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block">
 </div>
 <div style="font-size: 13px; color: #C2C8D8; margin: 6px 0 12px">Kondisi sebelum ada jembatan</div>
 <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px">
-<img src="assets/img-19.jpg" alt="Warga melintas di Jembatan Pendidikan" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block">
-<img src="assets/img-20.jpg" alt="Relawan VRI melintas dengan motor di jembatan" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block">
+<img loading="lazy" decoding="async" src="assets/img-19.webp" alt="Warga melintas di Jembatan Pendidikan" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block">
+<img loading="lazy" decoding="async" src="assets/img-20.webp" alt="Relawan VRI melintas dengan motor di jembatan" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block">
 </div>
 <div style="font-size: 13px; color: #C2C8D8; margin-top: 6px">Kondisi setelah ada jembatan</div>
 </div>
@@ -542,7 +549,7 @@ section[id],.span[id]{scroll-margin-top:78px}
 <div class="rv" style="background: linear-gradient(180deg, #5E1A26 0%, #3A1220 100%); border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 18px">
 <p style="margin: 0; font-size: 16px; line-height: 1.7; flex-grow: 1">“Terima kasih kepada Telkom Indonesia, Kibarkan Asa, dan Vertical Rescue Indonesia yang telah membentangkan Jembatan Pendidikan untuk akses sekolah siswa Sekolah Alam Leuser. Jembatan ini juga sangat membantu kami, OIC, dalam kegiatan penyelamatan satwa dilindungi dan juga bermasyarakat. Kami akan sangat jaga hadiah indah ini agar dapat digunakan sebaik-baiknya.”</p>
 <div style="display: flex; align-items: center; gap: 14px">
-<img src="assets/img-21.jpg" alt="Panut Hadisiswoyo" style="width: 56px; height: 56px; border-radius: 50%; object-fit: cover; object-position: center 20%; border: 2px solid #FFFFFF">
+<img loading="lazy" decoding="async" src="assets/img-21.webp" alt="Panut Hadisiswoyo" style="width: 56px; height: 56px; border-radius: 50%; object-fit: cover; object-position: center 20%; border: 2px solid #FFFFFF">
 <div style="border-left: 3px solid #FFFFFF; padding-left: 12px"><div style="font-weight: 700; font-size: 16px">Panut Hadisiswoyo</div><div style="font-size: 13px; font-style: italic; color: #F1D5DA">Founder Orangutan Information Centre (OIC)</div></div>
 </div>
 </div>
@@ -550,7 +557,7 @@ section[id],.span[id]{scroll-margin-top:78px}
 <div class="rv" style="background: linear-gradient(180deg, #5E1A26 0%, #3A1220 100%); border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 18px">
 <p style="margin: 0; font-size: 16px; line-height: 1.7; flex-grow: 1">“Saat air sungai meluap, anak-anak tidak bisa sekolah karena sangat berbahaya menggunakan sampan dengan arus deras. Alhamdulillah, sekarang anak-anak tetap bisa sekolah dan warga bisa berladang di saat air tinggi karena sudah ada jembatan ini.”</p>
 <div style="display: flex; align-items: center; gap: 14px">
-<img src="assets/img-22.jpg" alt="Desimah" style="width: 56px; height: 56px; border-radius: 50%; object-fit: cover; object-position: center 20%; border: 2px solid #FFFFFF">
+<img loading="lazy" decoding="async" src="assets/img-22.webp" alt="Desimah" style="width: 56px; height: 56px; border-radius: 50%; object-fit: cover; object-position: center 20%; border: 2px solid #FFFFFF">
 <div style="border-left: 3px solid #FFFFFF; padding-left: 12px"><div style="font-weight: 700; font-size: 16px">Desimah</div><div style="font-size: 13px; font-style: italic; color: #F1D5DA">Kepala Sekolah Alam Leuser</div></div>
 </div>
 </div>
@@ -558,7 +565,7 @@ section[id],.span[id]{scroll-margin-top:78px}
 <div class="rv" style="background: linear-gradient(180deg, #5E1A26 0%, #3A1220 100%); border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 18px">
 <p style="margin: 0; font-size: 16px; line-height: 1.7; flex-grow: 1">“Ini sudah jadi jembatan kedua, setelah jembatan gantung di daerah Singkil, Aceh, yang disponsori oleh Telkom Indonesia dengan bekerja sama dengan kami, Vertical Rescue Indonesia. Harapannya jembatan gantung ini bisa bermanfaat untuk kita semua dan dipelihara dengan baik.”</p>
 <div style="display: flex; align-items: center; gap: 14px">
-<img src="assets/img-23.jpg" alt="Irfan Trihandoko" style="width: 56px; height: 56px; border-radius: 50%; object-fit: cover; object-position: center 20%; border: 2px solid #FFFFFF">
+<img loading="lazy" decoding="async" src="assets/img-23.webp" alt="Irfan Trihandoko" style="width: 56px; height: 56px; border-radius: 50%; object-fit: cover; object-position: center 20%; border: 2px solid #FFFFFF">
 <div style="border-left: 3px solid #FFFFFF; padding-left: 12px"><div style="font-weight: 700; font-size: 16px">Irfan Trihandoko</div><div style="font-size: 13px; font-style: italic; color: #F1D5DA">Koordinator Vertical Rescue Indonesia Area Sumatera Utara</div></div>
 </div>
 </div>
@@ -567,10 +574,10 @@ section[id],.span[id]{scroll-margin-top:78px}
 
 <h3 style="margin: 80px 0 20px; font-weight: 700; font-size: 26px">Dokumentasi peresmian</h3>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px">
-<img src="assets/img-24.jpg" alt="Pengguntingan pita peresmian jembatan" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block">
-<img src="assets/img-25.jpg" alt="Siswa Sekolah Alam Leuser mengacungkan jempol" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block">
-<img src="assets/img-26.jpg" alt="Foto bersama tim, relawan VRI, dan warga" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block">
-<img src="assets/img-27.jpg" alt="Warga dan siswa menghadiri acara peresmian" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block">
+<img loading="lazy" decoding="async" src="assets/img-24.webp" alt="Pengguntingan pita peresmian jembatan" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block">
+<img loading="lazy" decoding="async" src="assets/img-25.webp" alt="Siswa Sekolah Alam Leuser mengacungkan jempol" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block">
+<img loading="lazy" decoding="async" src="assets/img-26.webp" alt="Foto bersama tim, relawan VRI, dan warga" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block">
+<img loading="lazy" decoding="async" src="assets/img-27.webp" alt="Warga dan siswa menghadiri acara peresmian" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block">
 </div>
 <p style="margin: 48px 0 0; font-size: 20px; font-weight: 600; text-align: center; color: #FFFFFF">“Karena setiap dari kita adalah <span class="asa rva">asa</span> bagi mereka yang membutuhkan.”</p>
 </div>
@@ -593,12 +600,12 @@ section[id],.span[id]{scroll-margin-top:78px}
 
 <!-- AGROFORESTRY DESA BABO: gaya post Agroforestry -->
 <section id="babo" style="position: relative; color: #FFFFFF; background: #0E1530">
-<div style="position: absolute; top: 0; left: 0; right: 0; height: 540px; overflow: hidden"><img class="bw zo" src="assets/img-28.jpg" alt="Lahan gundul penuh batang kayu tumbang di dekat rumah warga" style="width: 100%; height: 100%; max-width: 1600px; margin: 0 auto; object-fit: cover; display: block"></div>
+<div style="position: absolute; top: 0; left: 0; right: 0; height: 540px; overflow: hidden"><img loading="lazy" decoding="async" class="bw zo" src="assets/img-28.webp" alt="Lahan gundul penuh batang kayu tumbang di dekat rumah warga" style="width: 100%; height: 100%; max-width: 1600px; margin: 0 auto; object-fit: cover; display: block"></div>
 <div style="position: absolute; top: 0; left: 0; right: 0; height: 540px; background: linear-gradient(180deg, rgba(14,21,48,0.3) 0%, rgba(14,21,48,0.7) 60%, #0E1530 100%)"></div>
 <div aria-hidden="true" style="position: absolute; top: 380px; left: 0; right: 0; height: 900px; background: radial-gradient(50% 40% at 85% 30%, rgba(35,134,47,0.28) 0%, rgba(35,134,47,0) 70%)"></div>
 <div style="position: relative; max-width: 1200px; margin: 0 auto; padding: 120px 32px 0; box-sizing: border-box">
 <div style="display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
-<div style="flex: 0 1 360px; min-width: 0"><img class="rv" src="assets/img-29.png" alt="Agroforestry" style="width: 100%; max-width: 320px; height: auto; display: block"><div style="display: flex; align-items: center; gap: 10px; margin-top: 16px; font-size: 16px; font-weight: 500"><span>by</span><img src="assets/img-01.png" alt="Kibarkan Asa" style="height: 32px; width: auto"></div></div>
+<div style="flex: 0 1 360px; min-width: 0"><img loading="lazy" decoding="async" class="rv" src="assets/img-29.webp" alt="Agroforestry" style="width: 100%; max-width: 320px; height: auto; display: block"><div style="display: flex; align-items: center; gap: 10px; margin-top: 16px; font-size: 16px; font-weight: 500"><span>by</span><img decoding="async" src="assets/img-01.png" alt="Kibarkan Asa" style="height: 32px; width: auto"></div></div>
 <div style="flex: 1 1 480px; min-width: 0">
 <p style="margin: 0 0 10px; font-size: 16px; font-weight: 600; color: #D4F500">Proyek berjalan di Desa Babo, Aceh Tamiang</p>
 <h2 style="margin: 0 0 20px; font-weight: 800; font-size: clamp(38px, 4.4vw, 60px); line-height: 1.08">Menanam kembali nyawa Desa Babo</h2>
@@ -609,7 +616,7 @@ section[id],.span[id]{scroll-margin-top:78px}
 </div>
 
 <div class="rvx" style="position: relative; margin-top: 72px; border-radius: 12px; overflow: hidden">
-<img src="assets/img-30.jpg" alt="Perbandingan petani di kebun sawit kering dengan petani di lahan agroforestry yang subur" class="m-h240" style="width: 100%; height: 420px; object-fit: cover; object-position: center 40%; display: block">
+<img loading="lazy" decoding="async" src="assets/img-30.webp" alt="Perbandingan petani di kebun sawit kering dengan petani di lahan agroforestry yang subur" class="m-h240" style="width: 100%; height: 420px; object-fit: cover; object-position: center 40%; display: block">
 <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(14,21,48,0) 55%, rgba(14,21,48,0.9) 100%)"></div>
 
 </div>
@@ -618,7 +625,7 @@ section[id],.span[id]{scroll-margin-top:78px}
 <div style="display: flex; flex-direction: column; gap: 28px">
 
 <div class="m-step rv" style="display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 24px; align-items: center">
-<img src="assets/img-31.png" alt="Ilustrasi lahan yang diamankan" style="width: 240px; height: auto; display: block">
+<img loading="lazy" decoding="async" src="assets/img-31.webp" alt="Ilustrasi lahan yang diamankan" style="width: 240px; height: auto; display: block">
 <div>
 <div class="bar grow"></div>
 <div style="background: linear-gradient(90deg, rgba(10,14,30,0.85) 0%, rgba(10,14,30,0) 100%); padding: 20px 24px">
@@ -629,7 +636,7 @@ section[id],.span[id]{scroll-margin-top:78px}
 </div>
 
 <div class="m-step rv" style="display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 24px; align-items: center">
-<img src="assets/img-32.png" alt="Ilustrasi bibit tanaman dan pupuk" style="width: 240px; height: auto; display: block">
+<img loading="lazy" decoding="async" src="assets/img-32.webp" alt="Ilustrasi bibit tanaman dan pupuk" style="width: 240px; height: auto; display: block">
 <div>
 <div class="bar grow"></div>
 <div style="background: linear-gradient(90deg, rgba(10,14,30,0.85) 0%, rgba(10,14,30,0) 100%); padding: 20px 24px">
@@ -640,7 +647,7 @@ section[id],.span[id]{scroll-margin-top:78px}
 </div>
 
 <div class="m-step rv" style="display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 24px; align-items: center">
-<img src="assets/img-33.png" alt="Ilustrasi dua orang menanam bibit bersama" style="width: 240px; height: auto; display: block">
+<img loading="lazy" decoding="async" src="assets/img-33.webp" alt="Ilustrasi dua orang menanam bibit bersama" style="width: 240px; height: auto; display: block">
 <div>
 <div class="bar grow"></div>
 <div style="background: linear-gradient(90deg, rgba(10,14,30,0.85) 0%, rgba(10,14,30,0) 100%); padding: 20px 24px">
@@ -729,7 +736,7 @@ section[id],.span[id]{scroll-margin-top:78px}
 <p style="margin: 0">Kibarkan Asa adalah sebuah komunitas sosial yang terbentuk pada tahun 2019 oleh 20 orang pemuda di Medan, Sumatera Utara.</p>
 </div>
 </div>
-<img class="rv" src="assets/img-34.jpg" alt="Foto bersama anggota tim Kibarkan Asa" style="width: 100%; height: auto; display: block">
+<img loading="lazy" decoding="async" class="rv" src="assets/img-34.webp" alt="Foto bersama anggota tim Kibarkan Asa" style="width: 100%; height: auto; display: block">
 <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px">
 <span style="border: 1.5px solid #E3202A; border-radius: 999px; padding: 8px 16px; font-size: 15px; font-weight: 600">Koordinator: Atmaka Arif P.</span>
 <span style="border: 1.5px solid rgba(255,255,255,0.4); border-radius: 999px; padding: 8px 16px; font-size: 15px">Tim Funding</span>
@@ -752,7 +759,7 @@ section[id],.span[id]{scroll-margin-top:78px}
 
 <div class="rv" style="display: flex; flex-direction: column">
 <div style="position: relative; overflow: hidden">
-<img class="rvx" src="assets/img-35.jpg" alt="Relawan Kibarkan Asa membentangkan spanduk di Jembatan Harapan" style="width: 100%; height: 300px; object-fit: cover; display: block">
+<img loading="lazy" decoding="async" class="rvx" src="assets/img-35.webp" alt="Relawan Kibarkan Asa membentangkan spanduk di Jembatan Harapan" style="width: 100%; height: 300px; object-fit: cover; display: block">
 <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(96,8,14,0) 28%, rgba(96,8,14,0.78) 70%, rgba(96,8,14,0.96) 100%)"></div>
 <div class="wm" style="position: absolute; left: 22px; bottom: 18px; font-size: 36px; color: #FFFFFF">VolunTeam</div>
 </div>
@@ -762,7 +769,7 @@ section[id],.span[id]{scroll-margin-top:78px}
 
 <div class="rv" style="display: flex; flex-direction: column">
 <div style="position: relative; overflow: hidden">
-<img class="rvx" src="assets/img-36.jpg" alt="Tim teknis mengukur titik tiang utama jembatan" style="width: 100%; height: 300px; object-fit: cover; display: block">
+<img loading="lazy" decoding="async" class="rvx" src="assets/img-36.webp" alt="Tim teknis mengukur titik tiang utama jembatan" style="width: 100%; height: 300px; object-fit: cover; display: block">
 <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(96,8,14,0) 28%, rgba(96,8,14,0.78) 70%, rgba(96,8,14,0.96) 100%)"></div>
 <div class="wm" style="position: absolute; left: 22px; bottom: 18px; font-size: 36px; color: #FFFFFF">Jadi mitra</div>
 </div>
@@ -789,7 +796,7 @@ section[id],.span[id]{scroll-margin-top:78px}
 <p class="rv" style="margin: 18px 0 0; max-width: 460px; font-size: 16px; line-height: 1.7; color: #A9AEBB">Karena keyakinan kami sangat sederhana, sejak hari itu aku dan kamu adalah <span class="asa rva">asa</span> bagi mereka.</p>
 </div>
 <div class="m-closeimg" style="position: relative; min-height: 720px">
-<img class="rvr" src="assets/img-09.jpg" alt="Tiga anak sekolah berangkulan menyeberangi Jembatan Merdeka" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 45%">
+<img loading="lazy" decoding="async" class="rvr" src="assets/img-09.webp" alt="Tiga anak sekolah berangkulan menyeberangi Jembatan Merdeka" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 45%">
 </div>
 </div>
 </section>
@@ -808,7 +815,7 @@ section[id],.span[id]{scroll-margin-top:78px}
 <span style="display: inline-flex; align-items: center; gap: 10px"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg>[EMAIL KONTAK]</span>
 </div>
 </div>
-<img src="assets/img-01.png" alt="Kibarkan Asa" style="height: 40px; width: auto; display: block">
+<img decoding="async" src="assets/img-01.png" alt="Kibarkan Asa" style="height: 40px; width: auto; display: block">
 </div>
 <p style="margin: 48px 0 0; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.18); font-size: 13px; color: #C2C8D8">© 2026 Kibarkan Asa</p>
 </div>
