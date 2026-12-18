@@ -1,0 +1,797 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kibarkan Asa</title>
+<meta name="description" content="Kibarkan Asa, komunitas sosial di Sumatera Utara sejak 2019. Karena setiap dari kita adalah asa bagi mereka yang membutuhkan.">
+<link rel="icon" href="assets/img-04.png">
+<style>html{scroll-behavior:smooth}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}</style>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,500;1,600;1,700;1,800&amp;family=Archivo:wdth,wght@100..125,900&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0E1530}
+a{color:#E3202A}a:hover{color:#A8121A}
+.wm{font-family:'Archivo',sans-serif;font-stretch:125%;font-weight:900;text-transform:uppercase;line-height:0.86;letter-spacing:-0.01em}
+.navy{background:radial-gradient(60% 55% at 55% 108%,rgba(150,16,28,0.95) 0%,rgba(150,16,28,0) 72%),linear-gradient(180deg,#141C36 0%,#0E1530 100%)}
+.hatch{background-image:repeating-linear-gradient(125deg,rgba(255,255,255,0.04) 0 2px,transparent 2px 22px)}
+.bw{filter:grayscale(1) contrast(1.05)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 26px;border-radius:6px;font-family:'Poppins',sans-serif;font-weight:600;font-size:16px;text-decoration:none;transition:transform .2s cubic-bezier(.2,.8,.2,1),background-color .2s}
+.btn:hover{transform:translateY(-2px)}
+a:focus-visible,.btn:focus-visible{outline:3px solid #F4E21C;outline-offset:3px}
+.nav a.l{color:#FFFFFF;text-decoration:none;padding:12px 0;position:relative}
+.nav a.l::after{content:"";position:absolute;left:0;right:0;bottom:6px;height:2px;background:#E3202A;transform:scaleX(0);transform-origin:0 50%;transition:transform .25s}
+.nav a.l:hover::after{transform:scaleX(1)}
+.prog{position:absolute;left:0;bottom:0;height:3px;width:100%;transform-origin:0 50%;background:linear-gradient(90deg,#E3202A,#2C5BF0);transform:scaleX(0)}
+.line{display:block;overflow:hidden;padding:0.06em 0 0.02em}
+.ch{display:inline-block}
+.chev{font-family:'Archivo',sans-serif;font-stretch:125%;font-weight:900;letter-spacing:-0.08em;color:#F28C28}
+.brush{display:inline-block;background:linear-gradient(90deg,#1F4FD8 0%,#2C67E8 60%,rgba(44,103,232,0) 100%);padding:8px 64px 8px 18px;clip-path:polygon(0 8%,96% 0,100% 50%,97% 100%,2% 94%)}
+.marq{display:flex;gap:12px;width:max-content}
+.marq span{background:#F3F4F7;border-radius:8px;padding:10px 18px;font-weight:600;font-size:15px;white-space:nowrap}
+.bar{height:10px;background:linear-gradient(90deg,#D4F500 0%,#8CC400 45%,rgba(140,196,0,0) 100%);transform-origin:0 50%}
+.asa{background:linear-gradient(#E3202A,#E3202A) 0 92%/100% 0.34em no-repeat;padding:0 .1em;margin:0 -.04em;font-weight:800}
+.qmark{font-family:'Archivo',sans-serif;font-stretch:125%;font-weight:900;font-size:160px;line-height:0.7;color:#E3202A;display:block;height:70px}
+.outline{color:transparent;-webkit-text-stroke:2px rgba(255,255,255,0.22)}
+@media (max-width:760px){
+.m-hide{display:none!important}
+.m-full{width:100%!important}
+.m-pad{padding:56px 22px!important}
+.m-row{flex-direction:column!important;align-items:stretch!important}
+.m-right{justify-content:flex-start!important;padding:0 22px 22px!important;gap:20px!important}
+.m-right>div:first-child{text-align:left!important}
+.m-prof{grid-template-columns:118px minmax(0,1fr)!important;font-size:15px!important}
+.m-step{grid-template-columns:1fr!important}
+.m-step img{width:170px!important}
+.m-h240{height:240px!important}
+.m-h420{min-height:420px!important}
+.m-h320{min-height:320px!important}
+.m-h360{height:360px!important}
+.m-sec{padding-left:22px!important;padding-right:22px!important}
+.m-auto{flex:1 1 auto!important}
+.m-hero{height:auto!important;min-height:0!important;display:flex;flex-direction:column}
+.m-after img{object-position:62% 12%!important}
+.m-after{position:relative!important;left:0!important;right:auto!important;width:100%!important;height:380px!important;clip-path:polygon(0 0,100% 0,100% 88%,0 100%)!important}
+.m-seam{display:none!important}
+.m-b28{position:relative!important;bottom:auto!important;padding-top:20px!important;padding-bottom:48px!important}
+.m-cap{right:16px!important;bottom:auto!important;top:320px!important}
+.m-1col{grid-template-columns:1fr!important}
+.m-2col{grid-template-columns:1fr 1fr!important}
+.m-2col>div{padding:18px 12px 18px 0!important;border-right:0!important}
+.m-nooff{margin-top:0!important}
+.m-h300{height:300px!important}
+.m-left{text-align:left!important}
+.m-deck{height:72px!important}
+.m-lab{justify-content:flex-start!important}
+.m-lab .wm{font-size:30px!important}
+.m-lab span{text-align:left}
+.m-2col .wm{font-size:44px!important;white-space:nowrap}
+.m-2col .wm span[style*="font-size: 28px"]{font-size:22px!important}
+.span{padding-bottom:20px!important}
+.sx,.sxr{animation:none!important;transform:none!important}
+[style*="margin-top: 56px"],[style*="margin-top: 64px"],[style*="margin-top: 72px"],[style*="margin-top: 80px"],[style*="margin-top: 96px"],[style*="margin-top: 104px"],[style*="margin-top: 120px"]{margin-top:40px!important}
+[style*="margin: 80px 0"],[style*="margin: 96px 0"]{margin-top:40px!important}
+[style*="margin-bottom: 56px"],[style*="margin-bottom: 48px"]{margin-bottom:28px!important}
+[style*="padding: 120px 32px"],[style*="padding: 104px 32px"],[style*="padding: 96px 32px"],[style*="padding: 88px 32px"]{padding-top:48px!important;padding-bottom:48px!important}
+[style*="padding: 24px 32px 112px"],[style*="padding: 32px 32px 112px"]{padding-top:8px!important;padding-bottom:56px!important}
+[style*="padding: 40px 32px 0"]{padding-top:8px!important}
+[style*="gap: 56px"],[style*="gap: 64px"],[style*="gap: 48px"]{gap:28px!important}
+.qmark{font-size:110px!important;height:48px!important}
+.m-close{grid-template-columns:1fr!important}
+.m-closeimg{min-height:520px!important;order:2}
+}
+@media (prefers-reduced-motion:no-preference){
+@keyframes up{from{opacity:0;transform:translateY(32px)}to{opacity:1;transform:none}}
+@keyframes rise{from{transform:translateY(105%)}to{transform:none}}
+@keyframes sweep{from{clip-path:polygon(100% 0,100% 0,100% 100%,100% 100%)}}
+@keyframes seam{from{transform:translateX(70%);opacity:0}to{transform:none;opacity:1}}
+@keyframes kb{from{transform:scale(1.14)}to{transform:scale(1)}}
+@keyframes wipe{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes wipeR{from{clip-path:inset(0 0 0 100%)}to{clip-path:inset(0 0 0 0)}}
+@keyframes marq{to{transform:translateX(-50%)}}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes fadein{from{opacity:0}to{opacity:1}}
+@keyframes slidex{from{transform:translateX(8%)}to{transform:translateX(-22%)}}
+@keyframes slidexr{from{transform:translateX(-22%)}to{transform:translateX(8%)}}
+@keyframes drift{from{transform:translateY(40px)}to{transform:translateY(-40px)}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(6px)}}
+@keyframes mark{from{background-size:0% 0.34em}to{background-size:100% 0.34em}}
+.hl{animation:mark .7s 2s cubic-bezier(.2,.8,.2,1) both}
+.in{animation:up .9s cubic-bezier(.2,.8,.2,1) both;animation-delay:var(--d,0s)}
+.ch{animation:rise .8s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(.6s + var(--i) * 0.045s)}
+.after{animation:sweep 1.5s .15s cubic-bezier(.75,0,.2,1) both}
+.seam1{animation:seam 1.2s .55s cubic-bezier(.2,.8,.2,1) both}
+.seam2{animation:seam 1.2s .7s cubic-bezier(.2,.8,.2,1) both}
+.kb{animation:kb 3s cubic-bezier(.2,.8,.2,1) both}
+.bob{animation:bob 1.8s ease-in-out infinite}
+.marq{animation:marq 32s linear infinite}
+.marq:hover{animation-play-state:paused}
+.cable{stroke-dasharray:1;animation:draw 1.6s .2s cubic-bezier(.6,0,.2,1) both}
+.hang path{stroke-dasharray:1;animation:draw 1s 1s ease-out both}
+@supports (animation-timeline: view()){
+.prog{animation:grow linear both;animation-timeline:scroll(root)}
+.cable{animation:draw linear both;animation-timeline:view();animation-range:entry 15% cover 50%}
+.hang path{animation:draw linear both;animation-timeline:view();animation-range:entry 40% cover 60%}
+.rv{animation:up linear both;animation-timeline:view();animation-range:entry 5% cover 28%}
+.rvx{animation:wipe linear both;animation-timeline:view();animation-range:entry 10% cover 40%}
+.rvr{animation:wipeR linear both;animation-timeline:view();animation-range:entry 10% cover 40%}
+.rva{animation:mark linear both;animation-timeline:view();animation-range:entry 30% cover 50%}
+.grow{animation:grow linear both;animation-timeline:view();animation-range:entry 20% cover 45%}
+.sx{animation:slidex linear both;animation-timeline:view()}
+.sxr{animation:slidexr linear both;animation-timeline:view()}
+.drift{animation:drift linear both;animation-timeline:view()}
+}
+}
+
+</style>
+
+</head>
+<body>
+
+<div style="font-family: 'Poppins', sans-serif; color: #1B1B1D; background: #0E1530; width: 100%; overflow: hidden">
+
+<!-- NAV -->
+<header style="position: sticky; top: 0; z-index: 50; background: rgba(14,21,48,0.86); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid rgba(255,255,255,0.08)">
+<div class="prog" aria-hidden="true"></div>
+<div class="nav" style="max-width: 1280px; margin: 0 auto; padding: 10px 32px; display: flex; align-items: center; justify-content: space-between; gap: 16px">
+<a href="#beranda" aria-label="Kibarkan Asa, beranda"><img src="assets/img-01.png" alt="Kibarkan Asa" style="height: 38px; width: auto; display: block"></a>
+<nav style="display: flex; align-items: center; gap: 28px; font-weight: 500; font-size: 15px">
+<a class="l m-hide" href="#tentang">Tentang</a>
+<a class="l m-hide" href="#awal">Awal mula</a>
+<a class="l m-hide" href="#jejak">Proyek</a>
+<a class="l m-hide" href="#cerita">Lapangan</a>
+<a class="l m-hide" href="#babo">Agroforestry</a>
+<a class="l m-hide" href="#tim">Tim</a>
+</nav>
+</div>
+</header>
+
+<!-- HERO: kenalan dulu -->
+<section id="beranda" class="m-hero" style="position: relative; height: 820px; overflow: hidden; background: #0E1530; color: #FFFFFF">
+<div aria-hidden="true" style="position: absolute; inset: 0; background: radial-gradient(45% 50% at 12% 110%, rgba(150,16,28,0.9) 0%, rgba(150,16,28,0) 72%), linear-gradient(180deg, #141C36 0%, #0E1530 100%)"></div>
+<div class="hatch" aria-hidden="true" style="position: absolute; inset: 0"></div>
+<div class="after m-after" style="position: absolute; top: 0; bottom: 0; right: 0; width: 58%; clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%); overflow: hidden">
+<img class="kb" src="assets/img-02.jpg" alt="Seorang ibu warga Desa Sipitu Huta menggendong anaknya" style="width: 100%; height: 100%; object-fit: cover; object-position: 62% 18%; display: block">
+<div class="m-hide" aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(90deg, #0E1530 0%, rgba(14,21,48,0.75) 14%, rgba(14,21,48,0) 36%)"></div>
+<div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(14,21,48,0) 65%, rgba(14,21,48,0.7) 100%)"></div>
+</div>
+<div class="in m-cap" style="--d: 1.4s; position: absolute; right: 32px; bottom: 36px; display: inline-block; background: #1F4FD8; padding: 8px 20px; transform: skewX(-12deg)"><span style="display: inline-block; transform: skewX(12deg); font-size: 15px; font-weight: 600">Warga Desa Sipitu Huta</span></div>
+<div class="m-b28 m-sec" style="position: absolute; left: 0; right: 0; bottom: 96px; max-width: 1280px; margin: 0 auto; padding: 0 32px; box-sizing: border-box">
+<p class="in" style="--d: .5s; margin: 0 0 16px; font-size: 17px; font-weight: 500; color: #D3D8E6">Komunitas sosial di Sumatera Utara, sejak 2019</p>
+<h1 class="wm" aria-label="Kibarkan Asa" style="margin: 0; font-size: clamp(40px, 8.6vw, 128px)"><span aria-hidden="true"><span class="line"><span class="ch" style="--i: 0; color: #FFFFFF">K</span><span class="ch" style="--i: 1; color: #FFFFFF">I</span><span class="ch" style="--i: 2; color: #FFFFFF">B</span><span class="ch" style="--i: 3; color: #FFFFFF">A</span><span class="ch" style="--i: 4; color: #FFFFFF">R</span><span class="ch" style="--i: 5; color: #FFFFFF">K</span><span class="ch" style="--i: 6; color: #FFFFFF">A</span><span class="ch" style="--i: 7; color: #FFFFFF">N</span></span><span class="line"><span class="ch" style="--i: 8; color: #E3202A">A</span><span class="ch" style="--i: 9; color: #E3202A">S</span><span class="ch" style="--i: 10; color: #E3202A">A</span></span></span></h1>
+<p class="in" style="--d: 1.3s; margin: 24px 0 0; max-width: 440px; font-size: 20px; line-height: 1.5; font-weight: 600">“Karena setiap dari kita adalah <span class="asa hl">asa</span> bagi mereka yang membutuhkan.”</p>
+<p class="in" style="--d: 1.45s; margin: 12px 0 28px; max-width: 440px; font-size: 16px; line-height: 1.65; color: #C9CFDE">Memiliki tekad untuk dapat menyelesaikan masalah sosial di sekitar Sumatera Utara, seperti pendidikan, kesehatan, dan infrastruktur.</p>
+<a class="btn in" href="#tentang" style="--d: 1.6s; background: rgba(255,255,255,0.08); color: #FFFFFF; border: 1.5px solid rgba(255,255,255,0.6)">Kenali kami <svg class="bob" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.5" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></a>
+</div>
+</section>
+
+<div class="span" id="tentang" style="position: relative; background: #FFFFFF; color: #0E1530; padding: 8px 0 40px">
+<svg class="deck m-deck" viewBox="0 0 1440 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true" style="display: block; width: 100%; height: 150px">
+<g stroke="#0E1530" stroke-width="5" stroke-linecap="round" opacity="0.9"><path d="M90 10 V120"></path><path d="M1350 10 V120"></path></g>
+<path d="M30 112 H1410" stroke="#0E1530" stroke-width="3" opacity="0.5"></path>
+<g class="hang" stroke="#0E1530" stroke-width="1.5" fill="none" opacity="0.55"><path pathLength="1" d="M154 36.3 V112"></path><path pathLength="1" d="M218 49.0 V112"></path><path pathLength="1" d="M282 60.2 V112"></path><path pathLength="1" d="M346 69.9 V112"></path><path pathLength="1" d="M410 78.1 V112"></path><path pathLength="1" d="M474 84.7 V112"></path><path pathLength="1" d="M538 89.8 V112"></path><path pathLength="1" d="M602 93.4 V112"></path><path pathLength="1" d="M666 95.5 V112"></path><path pathLength="1" d="M730 96.0 V112"></path><path pathLength="1" d="M794 95.0 V112"></path><path pathLength="1" d="M858 92.4 V112"></path><path pathLength="1" d="M922 88.4 V112"></path><path pathLength="1" d="M986 82.8 V112"></path><path pathLength="1" d="M1050 75.7 V112"></path><path pathLength="1" d="M1114 67.1 V112"></path><path pathLength="1" d="M1178 56.9 V112"></path><path pathLength="1" d="M1242 45.2 V112"></path><path pathLength="1" d="M1306 32.0 V112"></path></g>
+<path class="cable" pathLength="1" d="M90 22 Q720 170 1350 22" fill="none" stroke="#E3202A" stroke-width="4" stroke-linecap="round"></path>
+</svg>
+<div class="rv m-lab" style="display: flex; justify-content: center; align-items: baseline; gap: 16px; padding: 0 22px; text-align: center">
+<span class="wm" style="font-size: 44px; color: transparent; -webkit-text-stroke: 1.5px #E3202A">01</span>
+<span style="font-size: 20px; font-weight: 600">Tentang kami</span>
+</div>
+</div>
+
+<!-- BAB 2: siapa kami -->
+<section style="position: relative; background: #FFFFFF">
+<div class="m-sec" style="max-width: 1200px; margin: 0 auto; padding: 32px 32px 112px; box-sizing: border-box">
+<div class="m-1col" style="display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: 64px; align-items: center">
+<div style="position: relative">
+<div aria-hidden="true" style="position: absolute; inset: 22px -22px -22px 22px; background: #E3202A"></div>
+<div aria-hidden="true" style="position: absolute; inset: -14px 34px 34px -14px; border: 3px solid #1F4FD8"></div>
+<img class="rvx" src="assets/img-03.jpg" alt="Tim Kibarkan Asa bersama warga di lokasi proyek" style="position: relative; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block">
+</div>
+<div>
+<img src="assets/img-04.png" alt="" style="height: 48px; width: auto; display: block; margin-bottom: 26px">
+<p class="rv" style="margin: 0 0 18px; font-size: 18px; line-height: 1.75">Kibarkan Asa adalah sebuah komunitas sosial yang terbentuk pada tahun 2019 oleh 20 orang pemuda di Medan, Sumatera Utara.</p>
+<p class="rv" style="margin: 0 0 18px; font-size: 18px; line-height: 1.75">Kibarkan Asa memiliki tekad untuk dapat menyelesaikan masalah sosial di sekitar <b>Sumatera Utara</b>, seperti pendidikan, kesehatan, infrastruktur, dan lainnya.</p>
+<p class="rv" style="margin: 0; font-size: 18px; line-height: 1.75">Terbentuk sejak akhir 2019, Kibarkan Asa telah berhasil menyelesaikan proyek sosial pertamanya, yaitu <b>“Jembatan Merdeka”</b>, pada tahun 2020.</p>
+</div>
+</div>
+<div style="margin-top: 104px">
+<div class="wm sxr" style="font-size: clamp(24px, 5.6vw, 84px); color: #0E1530; white-space: nowrap">Tekad,</div>
+<div class="wm sx m-left" style="font-size: clamp(24px, 5.6vw, 84px); color: #1F4FD8; white-space: nowrap; text-align: right">Dedikasi,</div>
+<div class="wm sxr" style="font-size: clamp(24px, 5.6vw, 84px); color: #E3202A; white-space: nowrap">&amp; Kemanusiaan</div>
+</div>
+<div class="rv m-row" style="display: flex; gap: 32px; align-items: center; margin-top: 80px; border-top: 3px solid #0E1530; padding-top: 32px">
+<div style="flex: 0 0 auto"><div style="font-size: 15px; font-weight: 600">Berawal dari</div><div style="font-size: 34px; font-weight: 800; color: #E3202A; line-height: 1.1">#AyoBikinNyata</div></div>
+<p style="margin: 0; flex: 1 1 auto; font-size: 16px; line-height: 1.7; color: #3A3A3E">Terbentuknya Kibarkan Asa berawal dari tim yang berpartisipasi di Kompetisi #AyoBikinNyata 2019 oleh CDC. Di kompetisi ini tim berhasil meraih <b>Top 10 Proposal Terbaik</b> namun belum berhasil mendapatkan pendanaan. Dengan <b>tekad yang kuat</b>, tim memutuskan untuk meneruskan proyek sosial dan membentuk Komunitas Kibarkan Asa.</p>
+</div>
+</div>
+</section>
+
+<div class="span" id="awal" style="position: relative; background: #121216; color: #FFFFFF; padding: 8px 0 40px">
+<svg class="deck m-deck" viewBox="0 0 1440 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true" style="display: block; width: 100%; height: 150px">
+<g stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.9"><path d="M90 10 V120"></path><path d="M1350 10 V120"></path></g>
+<path d="M30 112 H1410" stroke="#FFFFFF" stroke-width="3" opacity="0.5"></path>
+<g class="hang" stroke="#FFFFFF" stroke-width="1.5" fill="none" opacity="0.55"><path pathLength="1" d="M154 36.3 V112"></path><path pathLength="1" d="M218 49.0 V112"></path><path pathLength="1" d="M282 60.2 V112"></path><path pathLength="1" d="M346 69.9 V112"></path><path pathLength="1" d="M410 78.1 V112"></path><path pathLength="1" d="M474 84.7 V112"></path><path pathLength="1" d="M538 89.8 V112"></path><path pathLength="1" d="M602 93.4 V112"></path><path pathLength="1" d="M666 95.5 V112"></path><path pathLength="1" d="M730 96.0 V112"></path><path pathLength="1" d="M794 95.0 V112"></path><path pathLength="1" d="M858 92.4 V112"></path><path pathLength="1" d="M922 88.4 V112"></path><path pathLength="1" d="M986 82.8 V112"></path><path pathLength="1" d="M1050 75.7 V112"></path><path pathLength="1" d="M1114 67.1 V112"></path><path pathLength="1" d="M1178 56.9 V112"></path><path pathLength="1" d="M1242 45.2 V112"></path><path pathLength="1" d="M1306 32.0 V112"></path></g>
+<path class="cable" pathLength="1" d="M90 22 Q720 170 1350 22" fill="none" stroke="#E3202A" stroke-width="4" stroke-linecap="round"></path>
+</svg>
+<div class="rv m-lab" style="display: flex; justify-content: center; align-items: baseline; gap: 16px; padding: 0 22px; text-align: center">
+<span class="wm" style="font-size: 44px; color: transparent; -webkit-text-stroke: 1.5px #E3202A">02</span>
+<span style="font-size: 20px; font-weight: 600">Awal mula: sebelum ada jembatan</span>
+</div>
+</div>
+
+<!-- BAB 1: sebelum ada jembatan -->
+<section class="hatch" style="position: relative; background-color: #121216; color: #FFFFFF">
+<div class="m-sec" style="max-width: 1200px; margin: 0 auto; padding: 40px 32px 0; box-sizing: border-box">
+<div class="rv" style="max-width: 780px; margin-bottom: 56px">
+<p style="margin: 0 0 10px; font-size: 16px; font-weight: 600; color: #E3202A">Proyek pertama, 2019–2020</p>
+<p style="margin: 0; font-size: clamp(20px, 2.2vw, 28px); font-weight: 600; line-height: 1.45">Jembatan Asa Sumatera Utara adalah sebuah proyek sosial pertama yang diinisiasi oleh Kibarkan Asa. Inilah kondisi warga sebelum jembatan itu ada.</p>
+</div>
+<div class="m-row" style="display: flex; gap: 48px; align-items: flex-end">
+<h2 class="wm rv m-auto" style="flex: 1 1 560px; min-width: 0; margin: 0; font-size: clamp(44px, 7vw, 108px)">Terbiasa<br>bertaruh<br>nyawa</h2>
+<p class="rv m-auto" style="flex: 0 1 400px; margin: 0; font-size: 19px; line-height: 1.7; color: #D9DCE4">Warga kedua desa terutama anak-anak terbiasa bertaruh nyawa menyeberangi sungai selebar 100 meter dan sedalam 1–1,5 meter yang cukup deras.</p>
+</div>
+</div>
+<div style="position: relative; margin-top: 64px; overflow: hidden">
+<img class="rvx m-h300" src="assets/img-05.jpg" alt="Warga menunggu di atas rakit bambu di tepi Sungai Sei Ular" style="width: 100%; height: 600px; object-fit: cover; object-position: center 40%; display: block">
+<div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(18,18,22,0) 55%, #121216 100%)"></div>
+<div class="wm sx outline" aria-hidden="true" style="position: absolute; left: 0; bottom: 10px; white-space: nowrap; font-size: clamp(64px, 11vw, 170px); -webkit-text-stroke: 2px rgba(255,255,255,0.5)">Sungai Sei Ular · Sungai Sei Ular</div>
+</div>
+<div class="m-sec" style="max-width: 1200px; margin: 0 auto; padding: 24px 32px 0; box-sizing: border-box">
+<p class="rv" style="margin: 0 0 28px; font-size: 22px; font-weight: 600; max-width: 760px; line-height: 1.45">Kedua desa, Desa Bandar Kuala dan Desa Manggis, dipisahkan oleh Sungai Sei Ular selebar 100 m.</p>
+<div class="m-2col" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid rgba(255,255,255,0.16)">
+<div class="rv" style="padding: 28px 24px 28px 0; border-right: 1px solid rgba(255,255,255,0.12)"><div class="wm" style="font-size: 64px; color: #E3202A"><span class="count" style="--to: 100"><span class="num">100</span></span><span style="font-size: 28px"> m</span></div><div style="font-size: 15px; color: #C9CDD6; margin-top: 10px; line-height: 1.5">lebar Sungai Sei Ular</div></div>
+<div class="rv" style="padding: 28px 24px; border-right: 1px solid rgba(255,255,255,0.12)"><div class="wm" style="font-size: 64px; color: #E3202A"><span class="count" style="--to: 8"><span class="num">8</span></span><span style="font-size: 28px"> km</span></div><div style="font-size: 15px; color: #C9CDD6; margin-top: 10px; line-height: 1.5">jalur darat terdekat harus memutar, tidak bisa dilalui kendaraan bermotor saat hujan</div></div>
+<div class="rv" style="padding: 28px 24px; border-right: 1px solid rgba(255,255,255,0.12)"><div class="wm" style="font-size: 64px; color: #FFFFFF"><span class="count" style="--to: 50"><span class="num">50</span></span></div><div style="font-size: 15px; color: #C9CDD6; margin-top: 10px; line-height: 1.5">anak SD pengguna rakit dari Desa Manggis</div></div>
+<div class="rv" style="padding: 28px 0 28px 24px"><div class="wm" style="font-size: 64px; color: #FFFFFF"><span class="count" style="--to: 25"><span class="num">25</span></span></div><div style="font-size: 15px; color: #C9CDD6; margin-top: 10px; line-height: 1.5">anak SMP pengguna rakit dari Desa Manggis</div></div>
+</div>
+
+<div class="m-1col" style="display: grid; grid-template-columns: 1.25fr 1fr; gap: 56px; margin-top: 96px; align-items: start">
+<figure class="rv" style="margin: 0">
+<img class="rvx" src="assets/img-06.jpg" alt="Anak-anak merangkak naik dari rakit ke tepi sungai" style="width: 100%; aspect-ratio: 16 / 10; object-fit: cover; display: block">
+<figcaption style="margin-top: 22px"><div style="font-size: 26px; font-weight: 800; line-height: 1.2">Jika hujan deras, sekolah terpaksa libur</div><p style="margin: 10px 0 0; font-size: 16px; line-height: 1.7; color: #C9CDD6">Anak-anak sekolah terpaksa bolos sekolah jika air sungai naik akibat hujan deras.</p></figcaption>
+</figure>
+<figure class="rv m-nooff" style="margin: 140px 0 0">
+<img class="rvr" src="assets/img-07.jpg" alt="Ibu-ibu mendampingi anak berjalan menuju sungai" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block">
+<figcaption style="margin-top: 22px"><div style="font-size: 26px; font-weight: 800; line-height: 1.2">Harus didampingi orang dewasa</div><p style="margin: 10px 0 0; font-size: 16px; line-height: 1.7; color: #C9CDD6">Anak-anak sekolah harus menunggu untuk didampingi orangtuanya atau warga sekitar untuk menyeberangi sungai.</p></figcaption>
+</figure>
+</div>
+
+<div class="m-1col" style="display: grid; grid-template-columns: 1fr 1fr; gap: 56px; margin-top: 104px">
+<blockquote class="rv" style="margin: 0"><span class="qmark" aria-hidden="true">“</span><p style="margin: 0; font-size: clamp(24px, 2.6vw, 34px); font-weight: 700; line-height: 1.3">Rakit sungai ini satu-satunya akses untuk anak-anak kami bersekolah.</p><footer style="margin-top: 16px; font-size: 15px; color: #C9CDD6">Amsyari Damanik, warga dusun</footer></blockquote>
+<blockquote class="rv" style="margin: 0"><span class="qmark" aria-hidden="true" style="color: #2C5BF0">“</span><p style="margin: 0; font-size: clamp(24px, 2.6vw, 34px); font-weight: 700; line-height: 1.3">Kalau hujan deras air sungai naik, baiknya anak-anak kami di rumah saja terpaksa.</p><footer style="margin-top: 16px; font-size: 15px; color: #C9CDD6">Zulkifli Barus, Kepala Dusun 3 Desa Manggis</footer></blockquote>
+</div>
+</div>
+
+<!-- titik balik: jembatan -->
+<div style="position: relative; margin-top: 120px; background: #E3202A; overflow: hidden">
+<div class="wm drift m-hide" aria-hidden="true" style="position: absolute; right: -40px; top: -30px; font-size: 260px; color: rgba(255,255,255,0.08); white-space: nowrap">Asa</div>
+<div class="m-sec" style="position: relative; max-width: 1200px; margin: 0 auto; padding: 88px 32px; box-sizing: border-box">
+<p class="rv" style="margin: 0; font-size: clamp(22px, 2.6vw, 34px); font-weight: 600; line-height: 1.45; max-width: 900px; color: #FFFFFF">“Jembatan Asa Sumatera Utara adalah proyek pembangunan sebuah jembatan gantung menyeberangi sungai selebar +/- 100 meter untuk mereka yang selama ini bertaruh nyawa pada sebuah rakit bambu hanya agar bisa berangkat sekolah dan bekerja.”</p>
+<div class="m-1col" style="display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr); gap: 48px; align-items: center; margin-top: 56px">
+<div>
+<h3 class="wm rv" style="margin: 0 0 28px; font-size: clamp(30px, 4vw, 56px); color: #FFFFFF">Lebih mudah<br>jangkau sekolah</h3>
+<div style="display: grid; grid-template-columns: 1fr; gap: 12px; max-width: 420px">
+<div class="rv" style="display: flex; align-items: center; gap: 16px; background: rgba(0,0,0,0.16); padding: 20px 22px; border-radius: 4px"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"></path><path d="M8.5 12l2.5 2.5 4.5-5"></path></svg><span style="font-size: 26px; font-weight: 800; color: #FFFFFF">Aman</span></div>
+<div class="rv" style="display: flex; align-items: center; gap: 16px; background: rgba(0,0,0,0.16); padding: 20px 22px; border-radius: 4px"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" aria-hidden="true"><path d="M7 11v9H4v-9z"></path><path d="M7 11l4-7c1.5 0 2.5 1 2 3l-1 3h6c1.2 0 2 1 1.8 2.2l-1.3 6.5c-.2 1-1 1.3-2 1.3H7"></path></svg><span style="font-size: 26px; font-weight: 800; font-style: italic; color: #FFFFFF">Reliable</span></div>
+<div class="rv" style="display: flex; align-items: center; gap: 16px; background: rgba(0,0,0,0.16); padding: 20px 22px; border-radius: 4px"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" aria-hidden="true"><circle cx="12" cy="13" r="8"></circle><path d="M12 9v4l3 2"></path><path d="M9 2h6"></path></svg><span style="font-size: 26px; font-weight: 800; color: #FFFFFF">Hemat waktu</span></div>
+</div>
+</div>
+<figure class="rv" style="margin: 0; position: relative">
+<img class="rvr" src="assets/img-08.jpg" alt="Siswa berseragam merah putih menyeberang Jembatan Merdeka" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; border: 6px solid #FFFFFF; box-sizing: border-box">
+<figcaption style="margin-top: 12px; font-size: 15px; font-weight: 600; color: #FFFFFF">Sesudah: Jembatan Merdeka, 2020</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</section>
+
+<div class="span" id="jejak" style="position: relative; background: #1C1C1F; color: #FFFFFF; padding: 8px 0 40px">
+<svg class="deck m-deck" viewBox="0 0 1440 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true" style="display: block; width: 100%; height: 150px">
+<g stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.9"><path d="M90 10 V120"></path><path d="M1350 10 V120"></path></g>
+<path d="M30 112 H1410" stroke="#FFFFFF" stroke-width="3" opacity="0.5"></path>
+<g class="hang" stroke="#FFFFFF" stroke-width="1.5" fill="none" opacity="0.55"><path pathLength="1" d="M154 36.3 V112"></path><path pathLength="1" d="M218 49.0 V112"></path><path pathLength="1" d="M282 60.2 V112"></path><path pathLength="1" d="M346 69.9 V112"></path><path pathLength="1" d="M410 78.1 V112"></path><path pathLength="1" d="M474 84.7 V112"></path><path pathLength="1" d="M538 89.8 V112"></path><path pathLength="1" d="M602 93.4 V112"></path><path pathLength="1" d="M666 95.5 V112"></path><path pathLength="1" d="M730 96.0 V112"></path><path pathLength="1" d="M794 95.0 V112"></path><path pathLength="1" d="M858 92.4 V112"></path><path pathLength="1" d="M922 88.4 V112"></path><path pathLength="1" d="M986 82.8 V112"></path><path pathLength="1" d="M1050 75.7 V112"></path><path pathLength="1" d="M1114 67.1 V112"></path><path pathLength="1" d="M1178 56.9 V112"></path><path pathLength="1" d="M1242 45.2 V112"></path><path pathLength="1" d="M1306 32.0 V112"></path></g>
+<path class="cable" pathLength="1" d="M90 22 Q720 170 1350 22" fill="none" stroke="#E3202A" stroke-width="4" stroke-linecap="round"></path>
+</svg>
+<div class="rv m-lab" style="display: flex; justify-content: center; align-items: baseline; gap: 16px; padding: 0 22px; text-align: center">
+<span class="wm" style="font-size: 44px; color: transparent; -webkit-text-stroke: 1.5px #E3202A">03</span>
+<span style="font-size: 20px; font-weight: 600">Jejak kami</span>
+</div>
+</div>
+
+<!-- BAB 3: Our Projects -->
+<section class="hatch" style="position: relative; background-color: #1C1C1F; color: #FFFFFF">
+<div class="m-sec" style="max-width: 1280px; margin: 0 auto; padding: 24px 32px 112px; box-sizing: border-box">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: 40px">
+<h2 class="wm rv" style="margin: 0; font-size: clamp(40px, 6vw, 84px); color: #E3202A">Our<br>Projects</h2>
+<p class="rv" style="margin: 0; max-width: 420px; font-size: 17px; line-height: 1.7; color: #C9CDD6">Dari jembatan pertama di Serdang Bedagai sampai Agam, Palembayan.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 14px">
+
+<div class="m-row rv" style="position: relative; min-height: 220px; background: #111114; overflow: hidden; display: flex; align-items: stretch">
+<img src="assets/img-09.jpg" alt="Anak-anak di Jembatan Merdeka" class="m-full rvr" style="position: absolute; top: 0; right: 0; width: 66%; height: 100%; object-fit: cover; object-position: center 30%">
+<div style="position: absolute; inset: 0; background: linear-gradient(90deg, #111114 0%, #111114 32%, rgba(17,17,20,0.55) 52%, rgba(17,17,20,0.15) 70%, rgba(17,17,20,0.85) 100%)"></div>
+<div style="position: relative; flex: 1 1 auto; display: flex; flex-direction: column; justify-content: space-between; min-width: 0">
+<div style="padding: 30px 32px 16px">
+<div style="font-size: clamp(22px, 2.4vw, 32px); font-weight: 800; font-style: italic; line-height: 1.15; max-width: 520px">Jembatan Merdeka</div>
+<div style="font-size: 14px; font-style: italic; color: #D3D6DE; margin-top: 4px">Serdang Bedagai</div>
+</div>
+<div class="brush" style="align-self: flex-start; padding-left: 32px; font-size: 15px; font-style: italic; font-weight: 500">“Collaboration is The Key”</div>
+</div>
+<div class="m-right" style="position: relative; flex: 0 0 auto; display: flex; align-items: center; gap: 28px; padding: 24px 32px">
+<div style="text-align: right">
+<div style="font-size: 14px; font-weight: 600">IDR <span style="font-size: 26px; font-weight: 700">150</span> <span style="font-style: italic; font-weight: 400">Juta</span></div>
+<div style="font-size: clamp(48px, 5.4vw, 76px); font-weight: 800; font-style: italic; line-height: 1; color: rgba(255,255,255,0.08); -webkit-text-stroke: 2px #FFFFFF">2020</div>
+</div>
+<div style="min-width: 110px"><div style="font-size: 52px; font-weight: 800; line-height: 1">1<span style="font-size: 22px; vertical-align: top">st</span></div><div style="font-size: 20px; font-style: italic; font-weight: 300">Project</div></div>
+</div>
+</div>
+
+<div class="m-row rv" style="position: relative; min-height: 220px; background: #111114; overflow: hidden; display: flex; align-items: stretch">
+<img src="assets/img-10.jpg" alt="Warga berjalan di Jembatan Harapan" class="m-full rvr" style="position: absolute; top: 0; right: 0; width: 66%; height: 100%; object-fit: cover; object-position: center 30%">
+<div style="position: absolute; inset: 0; background: linear-gradient(90deg, #111114 0%, #111114 32%, rgba(17,17,20,0.55) 52%, rgba(17,17,20,0.15) 70%, rgba(17,17,20,0.85) 100%)"></div>
+<div style="position: relative; flex: 1 1 auto; display: flex; flex-direction: column; justify-content: space-between; min-width: 0">
+<div style="padding: 30px 32px 16px">
+<div style="font-size: clamp(22px, 2.4vw, 32px); font-weight: 800; font-style: italic; line-height: 1.15; max-width: 520px">Jembatan Harapan</div>
+<div style="font-size: 14px; font-style: italic; color: #D3D6DE; margin-top: 4px">Dolok Sanggul</div>
+</div>
+<div class="brush" style="align-self: flex-start; padding-left: 32px; font-size: 15px; font-style: italic; font-weight: 500">“The Social Media Power”</div>
+</div>
+<div class="m-right" style="position: relative; flex: 0 0 auto; display: flex; align-items: center; gap: 28px; padding: 24px 32px">
+<div style="text-align: right">
+<div style="font-size: 14px; font-weight: 600">IDR <span style="font-size: 26px; font-weight: 700">158</span> <span style="font-style: italic; font-weight: 400">Juta</span></div>
+<div style="font-size: clamp(48px, 5.4vw, 76px); font-weight: 800; font-style: italic; line-height: 1; color: rgba(255,255,255,0.08); -webkit-text-stroke: 2px #FFFFFF">2021</div>
+</div>
+<div style="min-width: 110px"><div style="font-size: 52px; font-weight: 800; line-height: 1">2<span style="font-size: 22px; vertical-align: top">nd</span></div><div style="font-size: 20px; font-style: italic; font-weight: 300">Project</div></div>
+</div>
+</div>
+
+<div class="m-row rv" style="position: relative; min-height: 220px; background: #111114; overflow: hidden; display: flex; align-items: stretch">
+<img src="assets/img-11.jpg" alt="Relawan membagikan bantuan kepada warga di pinggir jalan Medan" class="m-full rvr" style="position: absolute; top: 0; right: 0; width: 66%; height: 100%; object-fit: cover; object-position: center 40%">
+<div style="position: absolute; inset: 0; background: linear-gradient(90deg, #111114 0%, #111114 32%, rgba(17,17,20,0.55) 52%, rgba(17,17,20,0.15) 70%, rgba(17,17,20,0.85) 100%)"></div>
+<div style="position: relative; flex: 1 1 auto; display: flex; flex-direction: column; justify-content: space-between; min-width: 0">
+<div style="padding: 30px 32px 16px">
+<div style="font-size: clamp(22px, 2.4vw, 32px); font-weight: 800; font-style: italic; line-height: 1.15; max-width: 520px">Sekolah Nelayan &amp; Para Pejuang Kehidupan Medan</div>
+<div style="font-size: 14px; font-style: italic; color: #D3D6DE; margin-top: 4px">Belawan · Medan</div>
+</div>
+<div class="brush" style="align-self: flex-start; padding-left: 32px; font-size: 15px; font-style: italic; font-weight: 500">“We Rise by Lifting Others”</div>
+</div>
+<div class="m-right" style="position: relative; flex: 0 0 auto; display: flex; align-items: center; gap: 28px; padding: 24px 32px">
+<div style="text-align: right">
+
+<div style="font-size: clamp(48px, 5.4vw, 76px); font-weight: 800; font-style: italic; line-height: 1; color: rgba(255,255,255,0.08); -webkit-text-stroke: 2px #FFFFFF">2022</div>
+</div>
+<div style="min-width: 110px"><div style="font-size: 52px; font-weight: 800; line-height: 1">3·4<span style="font-size: 22px; vertical-align: top">th</span></div><div style="font-size: 20px; font-style: italic; font-weight: 300">Project</div></div>
+</div>
+</div>
+
+<div class="m-row rv" style="position: relative; min-height: 220px; background: #111114; overflow: hidden; display: flex; align-items: stretch">
+<img src="assets/img-12.jpg" alt="Spanduk terima kasih di Jembatan Perjuangan" class="m-full rvr" style="position: absolute; top: 0; right: 0; width: 66%; height: 100%; object-fit: cover; object-position: center 45%">
+<div style="position: absolute; inset: 0; background: linear-gradient(90deg, #111114 0%, #111114 32%, rgba(17,17,20,0.55) 52%, rgba(17,17,20,0.15) 70%, rgba(17,17,20,0.85) 100%)"></div>
+<div style="position: relative; flex: 1 1 auto; display: flex; flex-direction: column; justify-content: space-between; min-width: 0">
+<div style="padding: 30px 32px 16px">
+<div style="font-size: clamp(22px, 2.4vw, 32px); font-weight: 800; font-style: italic; line-height: 1.15; max-width: 520px">Jembatan Perjuangan</div>
+<div style="font-size: 14px; font-style: italic; color: #D3D6DE; margin-top: 4px">Aceh Singkil</div>
+</div>
+<div class="brush" style="align-self: flex-start; padding-left: 32px; font-size: 15px; font-style: italic; font-weight: 500">“Fully Funded by Telkom Indonesia”</div>
+</div>
+<div class="m-right" style="position: relative; flex: 0 0 auto; display: flex; align-items: center; gap: 28px; padding: 24px 32px">
+<div style="text-align: right">
+<div style="font-size: 14px; font-weight: 600">IDR <span style="font-size: 26px; font-weight: 700">359</span> <span style="font-style: italic; font-weight: 400">Juta</span></div>
+<div style="font-size: clamp(48px, 5.4vw, 76px); font-weight: 800; font-style: italic; line-height: 1; color: rgba(255,255,255,0.08); -webkit-text-stroke: 2px #FFFFFF">2023</div>
+</div>
+<div style="min-width: 110px"><div style="font-size: 52px; font-weight: 800; line-height: 1">5<span style="font-size: 22px; vertical-align: top">th</span></div><div style="font-size: 20px; font-style: italic; font-weight: 300">Project</div></div>
+</div>
+</div>
+
+<div class="m-row rv" style="position: relative; min-height: 220px; background: #111114; overflow: hidden; display: flex; align-items: stretch">
+<img src="assets/img-13.jpg" alt="Warga menyeberang Jembatan Pendidikan" class="m-full rvr" style="position: absolute; top: 0; right: 0; width: 66%; height: 100%; object-fit: cover; object-position: center 40%">
+<div style="position: absolute; inset: 0; background: linear-gradient(90deg, #111114 0%, #111114 32%, rgba(17,17,20,0.55) 52%, rgba(17,17,20,0.15) 70%, rgba(17,17,20,0.85) 100%)"></div>
+<div style="position: relative; flex: 1 1 auto; display: flex; flex-direction: column; justify-content: space-between; min-width: 0">
+<div style="padding: 30px 32px 16px">
+<div style="font-size: clamp(22px, 2.4vw, 32px); font-weight: 800; font-style: italic; line-height: 1.15; max-width: 520px">Jembatan Pendidikan</div>
+<div style="font-size: 14px; font-style: italic; color: #D3D6DE; margin-top: 4px">Besitang</div>
+</div>
+<div class="brush" style="align-self: flex-start; padding-left: 32px; font-size: 15px; font-style: italic; font-weight: 500">“Fully Funded by Telkom Indonesia”</div>
+</div>
+<div class="m-right" style="position: relative; flex: 0 0 auto; display: flex; align-items: center; gap: 28px; padding: 24px 32px">
+<div style="text-align: right">
+<div style="font-size: 14px; font-weight: 600">IDR <span style="font-size: 26px; font-weight: 700">273</span> <span style="font-style: italic; font-weight: 400">Juta</span></div>
+<div style="font-size: clamp(48px, 5.4vw, 76px); font-weight: 800; font-style: italic; line-height: 1; color: rgba(255,255,255,0.08); -webkit-text-stroke: 2px #FFFFFF">2024</div>
+</div>
+<div style="min-width: 110px"><div style="font-size: 52px; font-weight: 800; line-height: 1">6<span style="font-size: 22px; vertical-align: top">th</span></div><div style="font-size: 20px; font-style: italic; font-weight: 300">Project</div></div>
+</div>
+</div>
+
+<div class="m-row rv" style="position: relative; min-height: 220px; background: #111114; overflow: hidden; display: flex; align-items: stretch">
+<img src="assets/img-14.jpg" alt="Jembatan Syukur dari udara melintasi sungai" class="m-full rvr" style="position: absolute; top: 0; right: 0; width: 66%; height: 100%; object-fit: cover; object-position: center 55%">
+<div style="position: absolute; inset: 0; background: linear-gradient(90deg, #111114 0%, #111114 32%, rgba(17,17,20,0.55) 52%, rgba(17,17,20,0.15) 70%, rgba(17,17,20,0.85) 100%)"></div>
+<div style="position: relative; flex: 1 1 auto; display: flex; flex-direction: column; justify-content: space-between; min-width: 0">
+<div style="padding: 30px 32px 16px">
+<div style="font-size: clamp(22px, 2.4vw, 32px); font-weight: 800; font-style: italic; line-height: 1.15; max-width: 520px">Jembatan Syukur</div>
+<div style="font-size: 14px; font-style: italic; color: #D3D6DE; margin-top: 4px">Agam, Palembayan</div>
+</div>
+<div class="brush" style="align-self: flex-start; padding-left: 32px; font-size: 15px; font-style: italic; font-weight: 500">“Role Model: Herlan Wijanarko (CTO Telkom Group)”</div>
+</div>
+<div class="m-right" style="position: relative; flex: 0 0 auto; display: flex; align-items: center; gap: 28px; padding: 24px 32px">
+<div style="text-align: right">
+<div style="font-size: 14px; font-weight: 600">IDR <span style="font-size: 26px; font-weight: 700">234</span> <span style="font-style: italic; font-weight: 400">Juta</span></div>
+<div style="font-size: clamp(48px, 5.4vw, 76px); font-weight: 800; font-style: italic; line-height: 1; color: rgba(255,255,255,0.08); -webkit-text-stroke: 2px #FFFFFF">2024</div>
+</div>
+<div style="min-width: 110px"><div style="font-size: 52px; font-weight: 800; line-height: 1">7<span style="font-size: 22px; vertical-align: top">th</span></div><div style="font-size: 20px; font-style: italic; font-weight: 300">Project</div></div>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<div class="span" id="cerita" style="position: relative; background: #E3202A; color: #FFFFFF; padding: 8px 0 40px">
+<svg class="deck m-deck" viewBox="0 0 1440 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true" style="display: block; width: 100%; height: 150px">
+<g stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.9"><path d="M90 10 V120"></path><path d="M1350 10 V120"></path></g>
+<path d="M30 112 H1410" stroke="#FFFFFF" stroke-width="3" opacity="0.5"></path>
+<g class="hang" stroke="#FFFFFF" stroke-width="1.5" fill="none" opacity="0.55"><path pathLength="1" d="M154 36.3 V112"></path><path pathLength="1" d="M218 49.0 V112"></path><path pathLength="1" d="M282 60.2 V112"></path><path pathLength="1" d="M346 69.9 V112"></path><path pathLength="1" d="M410 78.1 V112"></path><path pathLength="1" d="M474 84.7 V112"></path><path pathLength="1" d="M538 89.8 V112"></path><path pathLength="1" d="M602 93.4 V112"></path><path pathLength="1" d="M666 95.5 V112"></path><path pathLength="1" d="M730 96.0 V112"></path><path pathLength="1" d="M794 95.0 V112"></path><path pathLength="1" d="M858 92.4 V112"></path><path pathLength="1" d="M922 88.4 V112"></path><path pathLength="1" d="M986 82.8 V112"></path><path pathLength="1" d="M1050 75.7 V112"></path><path pathLength="1" d="M1114 67.1 V112"></path><path pathLength="1" d="M1178 56.9 V112"></path><path pathLength="1" d="M1242 45.2 V112"></path><path pathLength="1" d="M1306 32.0 V112"></path></g>
+<path class="cable" pathLength="1" d="M90 22 Q720 170 1350 22" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"></path>
+</svg>
+<div class="rv m-lab" style="display: flex; justify-content: center; align-items: baseline; gap: 16px; padding: 0 22px; text-align: center">
+<span class="wm" style="font-size: 44px; color: transparent; -webkit-text-stroke: 1.5px #FFFFFF">04</span>
+<span style="font-size: 20px; font-weight: 600">Cerita dari lapangan</span>
+</div>
+</div>
+
+<!-- KISAH: Profil Lokasi Sipitu Huta -->
+<section id="harapan" style="position: relative; background: #E3202A; color: #FFFFFF">
+<div class="m-row" style="max-width: 1280px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: stretch">
+<div class="m-auto m-sec" style="flex: 1.3 1 520px; min-width: 0; padding: 96px 32px; box-sizing: border-box">
+<p style="margin: 0 0 8px; font-size: 16px; font-weight: 600">Cerita dari lapangan, proyek ke-2</p>
+<h2 style="margin: 0 0 28px; font-weight: 800; font-size: clamp(30px, 3.6vw, 48px); line-height: 1.1">Jembatan Harapan, Desa Sipitu Huta</h2>
+<div class="rv" style="background: #FFFFFF; color: #1B1B1D; border-radius: 8px; padding: 28px 32px; box-shadow: 0 10px 30px rgba(0,0,0,0.18); max-width: 620px">
+<p style="margin: 0; font-size: 20px; line-height: 1.55; font-weight: 500">“Jembatan ini sudah 20 tahun lebih sejak 1990-an. Dipakai bersama oleh anak sekolah, masyarakat terutama petani-petani di sini pergi ke sawah ladang.”</p>
+<p style="margin: 14px 0 0; font-size: 15px; font-weight: 600; color: #1F5FC4">Mak Menceria Purba (52), petani, warga Desa Sipitu Huta</p>
+</div>
+<h3 style="margin: 44px 0 18px; font-weight: 700; font-size: 32px; line-height: 1">Profil Lokasi</h3>
+<div class="m-prof" style="display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 8px 16px; font-size: 16px; line-height: 1.55; max-width: 620px">
+<span style="text-align: right; font-weight: 600">Lokasi:</span><span>Desa Sipitu Huta, Kec. Pollung, Kab. Humbang Hasundutan, Sumatera Utara</span>
+<span style="text-align: right; font-weight: 600">Nama sungai:</span><span>Sungai Aek Silang</span>
+<span style="text-align: right; font-weight: 600">Lebar sungai:</span><span>± 30 meter</span>
+<span style="text-align: right; font-weight: 600">Kedalaman:</span><span>2–6 meter</span>
+<span style="text-align: right; font-weight: 600">Panjang jembatan:</span><span>± 90 meter</span>
+</div>
+</div>
+<div class="m-h320 m-auto" style="flex: 1 1 380px; min-width: 0; position: relative; min-height: 600px">
+<img class="bw rvr" src="assets/img-10.jpg" alt="Seorang ibu berjalan di Jembatan Harapan, Desa Sipitu Huta" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%">
+<div style="position: absolute; inset: 0; background: linear-gradient(90deg, #E3202A 0%, rgba(227,32,42,0) 40%)"></div>
+<svg width="80" height="80" viewBox="0 0 80 80" aria-hidden="true" style="position: absolute; right: 32px; top: 40px"><path d="M10 10 A60 60 0 0 1 70 70" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round"></path><path d="M12 30 A38 38 0 0 1 50 68" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round"></path></svg>
+<span style="position: absolute; left: 24px; bottom: 28px; display: inline-block; background: #1F5FC4; padding: 8px 20px; transform: skewX(-12deg)"><span style="display: inline-block; transform: skewX(12deg); font-size: 16px; font-weight: 600">Berawal dari media sosial</span></span>
+</div>
+</div>
+</section>
+
+<!-- SOROTAN: Jembatan Pendidikan (laporan dokumentasi) -->
+<section id="pendidikan" style="position: relative; color: #FFFFFF; background: #0E1530">
+<svg class="m-hide" width="520" height="520" viewBox="0 0 520 520" aria-hidden="true" style="position: absolute; left: -200px; top: -160px"><g fill="none" stroke="#F28C28" stroke-width="2" opacity="0.55"><circle cx="260" cy="260" r="250"></circle><circle cx="260" cy="260" r="210"></circle><circle cx="260" cy="260" r="170"></circle><circle cx="260" cy="260" r="130"></circle></g></svg>
+<svg width="100%" height="60" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true" style="position: absolute; left: 0; top: 90px; opacity: 0.35"><path d="M0 30 C120 0 240 60 360 30 S600 0 720 30 960 60 1080 30 1320 0 1440 30" fill="none" stroke="#FFFFFF" stroke-width="2"></path><path d="M0 44 C120 14 240 74 360 44 S600 14 720 44 960 74 1080 44 1320 14 1440 44" fill="none" stroke="#FFFFFF" stroke-width="1.5"></path></svg>
+<div class="m-sec" style="position: relative; max-width: 1200px; margin: 0 auto; padding: 120px 32px 40px; box-sizing: border-box">
+<div class="m-row" style="display: flex; gap: 48px; align-items: center">
+<div class="m-auto" style="flex: 1 1 560px; min-width: 0">
+<p style="margin: 0 0 16px; display: inline-flex; align-items: center; gap: 10px; background: #E3202A; padding: 6px 14px; font-size: 15px; font-weight: 600; color: #FFFFFF; border-radius: 999px">Cerita dari lapangan, proyek ke-6</p>
+<h2 style="margin: 0; font-weight: 800; font-size: clamp(32px, 4.2vw, 60px); line-height: 1.08; max-width: 640px">Jembatan Pendidikan untuk Sekolah Alam Leuser</h2>
+<div class="chev" aria-hidden="true" style="font-size: 40px; line-height: 1; margin: 18px 0 6px">&gt;&gt;&gt;</div>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #D3D8E6; max-width: 560px">Desa Bukitmas, Kec. Besitang, Kab. Langkat, Sumatera Utara, bersama Telkom Indonesia &amp; Vertical Rescue Indonesia</p>
+</div>
+<div class="m-full m-auto" style="flex: 0 0 440px; position: relative">
+<div aria-hidden="true" style="position: absolute; inset: 18px -18px -18px 18px; border: 3px solid #F28C28; border-radius: 28px 4px 28px 4px"></div>
+<img class="rvx m-h360" src="assets/img-15.jpg" alt="Guru dan siswa menyeberangi Jembatan Pendidikan" style="position: relative; width: 100%; height: 520px; object-fit: cover; object-position: center 35%; display: block; border-radius: 28px 4px 28px 4px">
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 14px; margin-top: 72px">
+<div class="rv" style="background: rgba(255,255,255,0.06); border-left: 4px solid #F28C28; padding: 18px 20px"><div style="font-size: 32px; font-weight: 800; line-height: 1">± <span class="count" style="--to: 100"><span class="num">100</span></span> m</div><div style="font-size: 14px; color: #C9CFDE; margin-top: 6px">lebar Sungai Pantai Buaya</div></div>
+<div class="rv" style="background: rgba(255,255,255,0.06); border-left: 4px solid #F28C28; padding: 18px 20px"><div style="font-size: 32px; font-weight: 800; line-height: 1">2006</div><div style="font-size: 14px; color: #C9CFDE; margin-top: 6px">jembatan lama hilang diterjang banjir bandang</div></div>
+<div class="rv" style="background: rgba(255,255,255,0.06); border-left: 4px solid #F28C28; padding: 18px 20px"><div style="font-size: 32px; font-weight: 800; line-height: 1"><span class="count" style="--to: 100"><span class="num">100</span></span> KK</div><div style="font-size: 14px; color: #C9CFDE; margin-top: 6px">warga di daratan seberang</div></div>
+<div class="rv" style="background: rgba(255,255,255,0.06); border-left: 4px solid #F28C28; padding: 18px 20px"><div style="font-size: 32px; font-weight: 800; line-height: 1">± <span class="count" style="--to: 40"><span class="num">40</span></span></div><div style="font-size: 14px; color: #C9CFDE; margin-top: 6px">siswa Sekolah Alam Leuser</div></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 40px; margin-top: 64px">
+<div style="flex: 1 1 420px; min-width: 0">
+<h3 style="margin: 0 0 14px; font-weight: 700; font-size: 26px">Latar belakang</h3>
+<p style="margin: 0 0 14px; font-size: 16px; line-height: 1.75; color: #E3E7F1"><b>Sekolah Alam Leuser</b> adalah sekolah yang terletak di perbatasan Taman Nasional Gunung Leuser (TNGL) di Kabupaten Langkat, Sumatera Utara. Di jalur menuju kawasan sekolah tersebut terdapat Sungai Pantai Buaya selebar kurang lebih 100 meter, satu-satunya akses menuju sekolah sekaligus jalur akses antardusun di Desa Bukitmas.</p>
+<p style="margin: 0; font-size: 16px; line-height: 1.75; color: #E3E7F1">“Dahulu sebelumnya ada jembatan gantung di sini, namun sejak banjir bandang di tahun 2006, masyarakat dan para siswa memakai ‘getek’ atau sampan sederhana baik untuk sekolah maupun untuk keperluan masyarakat bertani,” ujar Akbar (31), salah satu pengurus Sekolah Alam Leuser.</p>
+</div>
+<div style="flex: 1 1 420px; min-width: 0">
+<h3 style="margin: 0 0 14px; font-weight: 700; font-size: 26px">Sebelum &amp; sesudah</h3>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px">
+<img src="assets/img-16.jpg" alt="Jalan setapak menuju sungai sebelum ada jembatan" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block">
+<img src="assets/img-17.jpg" alt="Getek untuk menyeberangi sungai" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block">
+<img src="assets/img-18.jpg" alt="Warga menyeberang dengan getek di sungai yang keruh" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block">
+</div>
+<div style="font-size: 13px; color: #C2C8D8; margin: 6px 0 12px">Kondisi sebelum ada jembatan</div>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px">
+<img src="assets/img-19.jpg" alt="Warga melintas di Jembatan Pendidikan" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block">
+<img src="assets/img-20.jpg" alt="Relawan VRI melintas dengan motor di jembatan" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block">
+</div>
+<div style="font-size: 13px; color: #C2C8D8; margin-top: 6px">Kondisi setelah ada jembatan</div>
+</div>
+</div>
+
+<h3 style="margin: 80px 0 24px; font-weight: 800; font-size: clamp(30px, 3.4vw, 44px)">Apa kata mereka?</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px">
+
+<div class="rv" style="background: linear-gradient(180deg, #5E1A26 0%, #3A1220 100%); border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 18px">
+<p style="margin: 0; font-size: 16px; line-height: 1.7; flex-grow: 1">“Terima kasih kepada Telkom Indonesia, Kibarkan Asa, dan Vertical Rescue Indonesia yang telah membentangkan Jembatan Pendidikan untuk akses sekolah siswa Sekolah Alam Leuser. Jembatan ini juga sangat membantu kami, OIC, dalam kegiatan penyelamatan satwa dilindungi dan juga bermasyarakat. Kami akan sangat jaga hadiah indah ini agar dapat digunakan sebaik-baiknya.”</p>
+<div style="display: flex; align-items: center; gap: 14px">
+<img src="assets/img-21.jpg" alt="Panut Hadisiswoyo" style="width: 56px; height: 56px; border-radius: 50%; object-fit: cover; object-position: center 20%; border: 2px solid #FFFFFF">
+<div style="border-left: 3px solid #FFFFFF; padding-left: 12px"><div style="font-weight: 700; font-size: 16px">Panut Hadisiswoyo</div><div style="font-size: 13px; font-style: italic; color: #F1D5DA">Founder Orangutan Information Centre (OIC)</div></div>
+</div>
+</div>
+
+<div class="rv" style="background: linear-gradient(180deg, #5E1A26 0%, #3A1220 100%); border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 18px">
+<p style="margin: 0; font-size: 16px; line-height: 1.7; flex-grow: 1">“Saat air sungai meluap, anak-anak tidak bisa sekolah karena sangat berbahaya menggunakan sampan dengan arus deras. Alhamdulillah, sekarang anak-anak tetap bisa sekolah dan warga bisa berladang di saat air tinggi karena sudah ada jembatan ini.”</p>
+<div style="display: flex; align-items: center; gap: 14px">
+<img src="assets/img-22.jpg" alt="Desimah" style="width: 56px; height: 56px; border-radius: 50%; object-fit: cover; object-position: center 20%; border: 2px solid #FFFFFF">
+<div style="border-left: 3px solid #FFFFFF; padding-left: 12px"><div style="font-weight: 700; font-size: 16px">Desimah</div><div style="font-size: 13px; font-style: italic; color: #F1D5DA">Kepala Sekolah Alam Leuser</div></div>
+</div>
+</div>
+
+<div class="rv" style="background: linear-gradient(180deg, #5E1A26 0%, #3A1220 100%); border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 18px">
+<p style="margin: 0; font-size: 16px; line-height: 1.7; flex-grow: 1">“Ini sudah jadi jembatan kedua, setelah jembatan gantung di daerah Singkil, Aceh, yang disponsori oleh Telkom Indonesia dengan bekerja sama dengan kami, Vertical Rescue Indonesia. Harapannya jembatan gantung ini bisa bermanfaat untuk kita semua dan dipelihara dengan baik.”</p>
+<div style="display: flex; align-items: center; gap: 14px">
+<img src="assets/img-23.jpg" alt="Irfan Trihandoko" style="width: 56px; height: 56px; border-radius: 50%; object-fit: cover; object-position: center 20%; border: 2px solid #FFFFFF">
+<div style="border-left: 3px solid #FFFFFF; padding-left: 12px"><div style="font-weight: 700; font-size: 16px">Irfan Trihandoko</div><div style="font-size: 13px; font-style: italic; color: #F1D5DA">Koordinator Vertical Rescue Indonesia Area Sumatera Utara</div></div>
+</div>
+</div>
+
+</div>
+
+<h3 style="margin: 80px 0 20px; font-weight: 700; font-size: 26px">Dokumentasi peresmian</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px">
+<img src="assets/img-24.jpg" alt="Pengguntingan pita peresmian jembatan" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block">
+<img src="assets/img-25.jpg" alt="Siswa Sekolah Alam Leuser mengacungkan jempol" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block">
+<img src="assets/img-26.jpg" alt="Foto bersama tim, relawan VRI, dan warga" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block">
+<img src="assets/img-27.jpg" alt="Warga dan siswa menghadiri acara peresmian" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block">
+</div>
+<p style="margin: 48px 0 0; font-size: 20px; font-weight: 600; text-align: center; color: #FFFFFF">“Karena setiap dari kita adalah <span class="asa rva">asa</span> bagi mereka yang membutuhkan.”</p>
+</div>
+<div style="height: 80px"></div>
+</section>
+
+
+<div class="span" id="babo-span" style="position: relative; background: #0E1530; color: #FFFFFF; padding: 8px 0 40px">
+<svg class="deck m-deck" viewBox="0 0 1440 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true" style="display: block; width: 100%; height: 150px">
+<g stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.9"><path d="M90 10 V120"></path><path d="M1350 10 V120"></path></g>
+<path d="M30 112 H1410" stroke="#FFFFFF" stroke-width="3" opacity="0.5"></path>
+<g class="hang" stroke="#FFFFFF" stroke-width="1.5" fill="none" opacity="0.55"><path pathLength="1" d="M154 36.3 V112"></path><path pathLength="1" d="M218 49.0 V112"></path><path pathLength="1" d="M282 60.2 V112"></path><path pathLength="1" d="M346 69.9 V112"></path><path pathLength="1" d="M410 78.1 V112"></path><path pathLength="1" d="M474 84.7 V112"></path><path pathLength="1" d="M538 89.8 V112"></path><path pathLength="1" d="M602 93.4 V112"></path><path pathLength="1" d="M666 95.5 V112"></path><path pathLength="1" d="M730 96.0 V112"></path><path pathLength="1" d="M794 95.0 V112"></path><path pathLength="1" d="M858 92.4 V112"></path><path pathLength="1" d="M922 88.4 V112"></path><path pathLength="1" d="M986 82.8 V112"></path><path pathLength="1" d="M1050 75.7 V112"></path><path pathLength="1" d="M1114 67.1 V112"></path><path pathLength="1" d="M1178 56.9 V112"></path><path pathLength="1" d="M1242 45.2 V112"></path><path pathLength="1" d="M1306 32.0 V112"></path></g>
+<path class="cable" pathLength="1" d="M90 22 Q720 170 1350 22" fill="none" stroke="#D4F500" stroke-width="4" stroke-linecap="round"></path>
+</svg>
+<div class="rv m-lab" style="display: flex; justify-content: center; align-items: baseline; gap: 16px; padding: 0 22px; text-align: center">
+<span class="wm" style="font-size: 44px; color: transparent; -webkit-text-stroke: 1.5px #D4F500">05</span>
+<span style="font-size: 20px; font-weight: 600">Yang sedang berjalan</span>
+</div>
+</div>
+
+<!-- AGROFORESTRY DESA BABO: gaya post Agroforestry -->
+<section id="babo" style="position: relative; color: #FFFFFF; background: #0E1530">
+<div style="position: absolute; top: 0; left: 0; right: 0; height: 540px; overflow: hidden"><img class="bw zo" src="assets/img-28.jpg" alt="Lahan gundul penuh batang kayu tumbang di dekat rumah warga" style="width: 100%; height: 100%; max-width: 1600px; margin: 0 auto; object-fit: cover; display: block"></div>
+<div style="position: absolute; top: 0; left: 0; right: 0; height: 540px; background: linear-gradient(180deg, rgba(14,21,48,0.3) 0%, rgba(14,21,48,0.7) 60%, #0E1530 100%)"></div>
+<div aria-hidden="true" style="position: absolute; top: 380px; left: 0; right: 0; height: 900px; background: radial-gradient(50% 40% at 85% 30%, rgba(35,134,47,0.28) 0%, rgba(35,134,47,0) 70%)"></div>
+<div style="position: relative; max-width: 1200px; margin: 0 auto; padding: 120px 32px 0; box-sizing: border-box">
+<div style="display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div style="flex: 0 1 360px; min-width: 0"><img class="rv" src="assets/img-29.png" alt="Agroforestry" style="width: 100%; max-width: 320px; height: auto; display: block"><div style="display: flex; align-items: center; gap: 10px; margin-top: 16px; font-size: 16px; font-weight: 500"><span>by</span><img src="assets/img-01.png" alt="Kibarkan Asa" style="height: 32px; width: auto"></div></div>
+<div style="flex: 1 1 480px; min-width: 0">
+<p style="margin: 0 0 10px; font-size: 16px; font-weight: 600; color: #D4F500">Proyek berjalan di Desa Babo, Aceh Tamiang</p>
+<h2 style="margin: 0 0 20px; font-weight: 800; font-size: clamp(38px, 4.4vw, 60px); line-height: 1.08">Menanam kembali nyawa Desa Babo</h2>
+<p style="margin: 0 0 18px; font-size: 20px; font-weight: 600; color: #D4F500">Tanah Desa Babo sedang berteriak, dan kita adalah jawabannya!</p>
+<p style="margin: 0 0 16px; font-size: 18px; line-height: 1.7; color: #E3E7F1">Agroforestry adalah sistem pengelolaan lahan yang mengombinasikan pepohonan, tanaman pertanian, dan/atau ternak dalam satu area secara terpadu. Sistem ini meniru cara kerja alam sehingga lahan menjadi lebih produktif, berkelanjutan, serta tanah tahan terhadap hujan &amp; kekeringan.</p>
+<p style="margin: 0; font-size: 18px; line-height: 1.7; color: #E3E7F1">Kibarkan Asa hadir bukan menghapus sawit, melainkan menyeimbangkannya. Lahan 40×20 ini adalah titik awal perlawanan kita terhadap abrasi, sebuah bukti nyata bahwa tangan kita mampu memulihkan apa yang telah rusak.</p>
+</div>
+</div>
+
+<div class="rvx" style="position: relative; margin-top: 72px; border-radius: 12px; overflow: hidden">
+<img src="assets/img-30.jpg" alt="Perbandingan petani di kebun sawit kering dengan petani di lahan agroforestry yang subur" class="m-h240" style="width: 100%; height: 420px; object-fit: cover; object-position: center 40%; display: block">
+<div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(14,21,48,0) 55%, rgba(14,21,48,0.9) 100%)"></div>
+
+</div>
+
+<h3 style="margin: 96px 0 36px; font-weight: 700; font-size: clamp(32px, 3.6vw, 48px); line-height: 1.1">Rencana Tahapan Agroforestri</h3>
+<div style="display: flex; flex-direction: column; gap: 28px">
+
+<div class="m-step rv" style="display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 24px; align-items: center">
+<img src="assets/img-31.png" alt="Ilustrasi lahan yang diamankan" style="width: 240px; height: auto; display: block">
+<div>
+<div class="bar grow"></div>
+<div style="background: linear-gradient(90deg, rgba(10,14,30,0.85) 0%, rgba(10,14,30,0) 100%); padding: 20px 24px">
+<div style="font-size: 24px; font-weight: 800">Pembelian Tanah</div>
+<p style="margin: 6px 0 0; font-size: 18px; line-height: 1.55; color: #E3E7F1; max-width: 620px">Mengamankan lahan sebagai ruang hijau produktif yang terlindungi.</p>
+</div>
+</div>
+</div>
+
+<div class="m-step rv" style="display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 24px; align-items: center">
+<img src="assets/img-32.png" alt="Ilustrasi bibit tanaman dan pupuk" style="width: 240px; height: auto; display: block">
+<div>
+<div class="bar grow"></div>
+<div style="background: linear-gradient(90deg, rgba(10,14,30,0.85) 0%, rgba(10,14,30,0) 100%); padding: 20px 24px">
+<div style="font-size: 24px; font-weight: 800">Penyediaan Bibit</div>
+<p style="margin: 6px 0 0; font-size: 18px; line-height: 1.55; color: #E3E7F1; max-width: 620px">Pengadaan bibit tanaman kehutanan dan pertanian yang saling mendukung ekosistem.</p>
+</div>
+</div>
+</div>
+
+<div class="m-step rv" style="display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 24px; align-items: center">
+<img src="assets/img-33.png" alt="Ilustrasi dua orang menanam bibit bersama" style="width: 240px; height: auto; display: block">
+<div>
+<div class="bar grow"></div>
+<div style="background: linear-gradient(90deg, rgba(10,14,30,0.85) 0%, rgba(10,14,30,0) 100%); padding: 20px 24px">
+<div style="font-size: 24px; font-weight: 800">Penanaman</div>
+<p style="margin: 6px 0 0; font-size: 18px; line-height: 1.55; color: #E3E7F1; max-width: 620px">Menanam bersama, memulihkan tanah, dan menumbuhkan manfaat ekologis &amp; sosial.</p>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+
+<div class="navy" style="position: relative; margin-top: 80px">
+<div style="max-width: 1200px; margin: 0 auto; padding: 48px 32px 120px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 40px">
+<div style="flex: 1.2 1 480px; min-width: 0">
+<h3 style="margin: 0 0 18px; font-weight: 700; font-size: 26px">RAB <span style="font-weight: 400; font-size: 16px">(Rencana Anggaran Biaya)</span></h3>
+<div style="border-radius: 10px; overflow: hidden; border: 1px solid rgba(212,245,0,0.35)">
+
+<div style="display: grid; grid-template-columns: minmax(0, 1fr) 140px; gap: 12px; padding: 11px 18px; background: rgba(140,196,0,0.04); font-size: 15px"><span>Akuisisi lahan</span><span style="text-align: right; font-weight: 600">10.000.000</span></div>
+
+<div style="display: grid; grid-template-columns: minmax(0, 1fr) 140px; gap: 12px; padding: 11px 18px; background: rgba(140,196,0,0.12); font-size: 15px"><span>Persiapan &amp; restorasi</span><span style="text-align: right; font-weight: 600">20.000.000</span></div>
+
+<div style="display: grid; grid-template-columns: minmax(0, 1fr) 140px; gap: 12px; padding: 11px 18px; background: rgba(140,196,0,0.04); font-size: 15px"><span>Pengadaan bibit</span><span style="text-align: right; font-weight: 600">35.000.000</span></div>
+
+<div style="display: grid; grid-template-columns: minmax(0, 1fr) 140px; gap: 12px; padding: 11px 18px; background: rgba(140,196,0,0.12); font-size: 15px"><span>Sarana &amp; prasarana</span><span style="text-align: right; font-weight: 600">20.000.000</span></div>
+
+<div style="display: grid; grid-template-columns: minmax(0, 1fr) 140px; gap: 12px; padding: 11px 18px; background: rgba(140,196,0,0.04); font-size: 15px"><span>Balai pendidikan</span><span style="text-align: right; font-weight: 600">25.000.000</span></div>
+
+<div style="display: grid; grid-template-columns: minmax(0, 1fr) 140px; gap: 12px; padding: 11px 18px; background: rgba(140,196,0,0.12); font-size: 15px"><span>Aksesibilitas</span><span style="text-align: right; font-weight: 600">5.000.000</span></div>
+
+<div style="display: grid; grid-template-columns: minmax(0, 1fr) 140px; gap: 12px; padding: 11px 18px; background: rgba(140,196,0,0.04); font-size: 15px"><span>Dana darurat</span><span style="text-align: right; font-weight: 600">10.000.000</span></div>
+
+<div style="display: grid; grid-template-columns: minmax(0, 1fr) 140px; gap: 12px; padding: 13px 18px; background: #23862F; font-size: 16px; font-weight: 700"><span>Total</span><span style="text-align: right">125.000.000</span></div>
+</div>
+</div>
+<div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<div>
+<h3 style="margin: 0 0 18px; font-weight: 700; font-size: 26px">Timeplan</h3>
+
+<div style="display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 14px; align-items: start; margin-bottom: 12px">
+<span style="background: #23862F; border-radius: 999px; padding: 3px 0; text-align: center; font-weight: 600; font-size: 13px">Pra-fase</span>
+<div><div style="font-weight: 600; font-size: 15px">Penggalangan donasi &amp; konsolidasi</div><div style="font-size: 13px; color: #C2C8D8">26 Januari – 10 Februari</div></div>
+</div>
+
+<div style="display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 14px; align-items: start; margin-bottom: 12px">
+<span style="background: #23862F; border-radius: 999px; padding: 3px 0; text-align: center; font-weight: 600; font-size: 13px">Fase 1</span>
+<div><div style="font-weight: 600; font-size: 15px">Persiapan &amp; sosialisasi</div><div style="font-size: 13px; color: #C2C8D8">11 – 24 Februari</div></div>
+</div>
+
+<div style="display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 14px; align-items: start; margin-bottom: 12px">
+<span style="background: #23862F; border-radius: 999px; padding: 3px 0; text-align: center; font-weight: 600; font-size: 13px">Fase 2</span>
+<div><div style="font-weight: 600; font-size: 15px">Infrastruktur &amp; pengadaan</div><div style="font-size: 13px; color: #C2C8D8">25 Februari – 10 Maret 2026</div></div>
+</div>
+
+<div style="display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 14px; align-items: start; margin-bottom: 12px">
+<span style="background: #23862F; border-radius: 999px; padding: 3px 0; text-align: center; font-weight: 600; font-size: 13px">Fase 3</span>
+<div><div style="font-weight: 600; font-size: 15px">Aksi tanam &amp; peresmian</div><div style="font-size: 13px; color: #C2C8D8">12 Maret 2026 dan seterusnya</div></div>
+</div>
+
+</div>
+</div>
+</div>
+</div>
+</section>
+
+
+<div class="span" id="tim-span" style="position: relative; background: #1C1C1F; color: #FFFFFF; padding: 8px 0 40px">
+<svg class="deck m-deck" viewBox="0 0 1440 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true" style="display: block; width: 100%; height: 150px">
+<g stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.9"><path d="M90 10 V120"></path><path d="M1350 10 V120"></path></g>
+<path d="M30 112 H1410" stroke="#FFFFFF" stroke-width="3" opacity="0.5"></path>
+<g class="hang" stroke="#FFFFFF" stroke-width="1.5" fill="none" opacity="0.55"><path pathLength="1" d="M154 36.3 V112"></path><path pathLength="1" d="M218 49.0 V112"></path><path pathLength="1" d="M282 60.2 V112"></path><path pathLength="1" d="M346 69.9 V112"></path><path pathLength="1" d="M410 78.1 V112"></path><path pathLength="1" d="M474 84.7 V112"></path><path pathLength="1" d="M538 89.8 V112"></path><path pathLength="1" d="M602 93.4 V112"></path><path pathLength="1" d="M666 95.5 V112"></path><path pathLength="1" d="M730 96.0 V112"></path><path pathLength="1" d="M794 95.0 V112"></path><path pathLength="1" d="M858 92.4 V112"></path><path pathLength="1" d="M922 88.4 V112"></path><path pathLength="1" d="M986 82.8 V112"></path><path pathLength="1" d="M1050 75.7 V112"></path><path pathLength="1" d="M1114 67.1 V112"></path><path pathLength="1" d="M1178 56.9 V112"></path><path pathLength="1" d="M1242 45.2 V112"></path><path pathLength="1" d="M1306 32.0 V112"></path></g>
+<path class="cable" pathLength="1" d="M90 22 Q720 170 1350 22" fill="none" stroke="#E3202A" stroke-width="4" stroke-linecap="round"></path>
+</svg>
+<div class="rv m-lab" style="display: flex; justify-content: center; align-items: baseline; gap: 16px; padding: 0 22px; text-align: center">
+<span class="wm" style="font-size: 44px; color: transparent; -webkit-text-stroke: 1.5px #E3202A">06</span>
+<span style="font-size: 20px; font-weight: 600">Orang-orang di baliknya</span>
+</div>
+</div>
+
+<!-- TIM: gaya slide "Our Team" -->
+<section id="tim" class="hatch" style="position: relative; background-color: #1C1C1F; color: #FFFFFF; overflow: hidden">
+<div class="m-sec" style="max-width: 1280px; margin: 0 auto; padding: 104px 32px 96px; box-sizing: border-box">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: 36px">
+<h2 class="wm" style="margin: 0; font-size: clamp(40px, 6vw, 84px); color: #E3202A">Our<br>Team</h2>
+<div style="max-width: 460px; font-size: 16px; line-height: 1.7; color: #C9CDD6">
+<p style="margin: 0">Kibarkan Asa adalah sebuah komunitas sosial yang terbentuk pada tahun 2019 oleh 20 orang pemuda di Medan, Sumatera Utara.</p>
+</div>
+</div>
+<img class="rv" src="assets/img-34.jpg" alt="Foto bersama anggota tim Kibarkan Asa" style="width: 100%; height: auto; display: block">
+<div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px">
+<span style="border: 1.5px solid #E3202A; border-radius: 999px; padding: 8px 16px; font-size: 15px; font-weight: 600">Koordinator: Atmaka Arif P.</span>
+<span style="border: 1.5px solid rgba(255,255,255,0.4); border-radius: 999px; padding: 8px 16px; font-size: 15px">Tim Funding</span>
+<span style="border: 1.5px solid rgba(255,255,255,0.4); border-radius: 999px; padding: 8px 16px; font-size: 15px">Tim Teknis</span>
+<span style="border: 1.5px solid rgba(255,255,255,0.4); border-radius: 999px; padding: 8px 16px; font-size: 15px">Tim Media Kreatif</span>
+<span style="border: 1.5px solid rgba(255,255,255,0.4); border-radius: 999px; padding: 8px 16px; font-size: 15px">Tim Buzzer</span>
+</div>
+</div>
+</section>
+
+
+<!-- IKUT TERLIBAT -->
+<section id="terlibat" style="background: #FFFFFF">
+<div class="m-sec" style="max-width: 1200px; margin: 0 auto; padding: 104px 32px 88px; box-sizing: border-box">
+<div class="m-row" style="display: flex; justify-content: space-between; align-items: flex-end; gap: 32px; margin-bottom: 48px">
+<h2 class="wm rv" style="margin: 0; font-size: clamp(40px, 6vw, 88px); color: #1F4FD8">Ikut<br><span style="color: #E3202A">terlibat</span></h2>
+<p class="rv" style="margin: 0; max-width: 420px; font-size: 17px; line-height: 1.7; color: #3A3A3E">Collaboration is the key. Ada dua cara untuk ikut membentangkan jembatan berikutnya.</p>
+</div>
+<div class="m-1col" style="display: grid; grid-template-columns: 1fr 1fr; gap: 28px">
+
+<div class="rv" style="display: flex; flex-direction: column">
+<div style="position: relative; overflow: hidden">
+<img class="rvx" src="assets/img-35.jpg" alt="Relawan Kibarkan Asa membentangkan spanduk di Jembatan Harapan" style="width: 100%; height: 300px; object-fit: cover; display: block">
+<div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(227,32,42,0) 45%, rgba(227,32,42,0.92) 100%)"></div>
+<div class="wm" style="position: absolute; left: 22px; bottom: 18px; font-size: 36px; color: #FFFFFF">VolunTeam</div>
+</div>
+<p style="margin: 18px 0 12px; font-size: 16px; line-height: 1.65; color: #3A3A3E; flex-grow: 1">Program volunteer untuk menggerakkan jiwa sosial di kalangan karyawan, sekaligus sarana memperluas jaringan komunitas. #AyoJadiOrangBaik</p>
+<a href="#terlibat" style="font-weight: 700; font-size: 16px">Daftar relawan</a>
+</div>
+
+<div class="rv" style="display: flex; flex-direction: column">
+<div style="position: relative; overflow: hidden">
+<img class="rvx" src="assets/img-36.jpg" alt="Tim teknis mengukur titik tiang utama jembatan" style="width: 100%; height: 300px; object-fit: cover; display: block">
+<div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(227,32,42,0) 45%, rgba(227,32,42,0.92) 100%)"></div>
+<div class="wm" style="position: absolute; left: 22px; bottom: 18px; font-size: 36px; color: #FFFFFF">Jadi mitra</div>
+</div>
+<p style="margin: 18px 0 12px; font-size: 16px; line-height: 1.65; color: #3A3A3E; flex-grow: 1">Menjadi partner BUMN, terutama Telkom, dalam menjalankan program sosial melalui program Volunteam.</p>
+<a href="#terlibat" style="font-weight: 700; font-size: 16px">Ajak kolaborasi</a>
+</div>
+
+</div>
+<div style="display: flex; align-items: center; gap: 20px; margin-top: 64px; padding-top: 32px; border-top: 1px solid #E4E6EC">
+<span style="flex: 0 0 auto; font-size: 15px; font-weight: 600">Bersama:</span>
+<div style="flex: 1 1 auto; min-width: 0; overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent)">
+<div class="marq"><span>Telkom Indonesia</span><span>Vertical Rescue Indonesia</span><span>Medan Ride Foundation</span><span>117 Coffee</span><span>[LOGO MITRA LAIN]</span><span aria-hidden="true">Telkom Indonesia</span><span aria-hidden="true">Vertical Rescue Indonesia</span><span aria-hidden="true">Medan Ride Foundation</span><span aria-hidden="true">117 Coffee</span><span aria-hidden="true">[LOGO MITRA LAIN]</span></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- PENUTUP: Terimakasih Orang Baik, foto penuh sampai tepi -->
+<section class="hatch" style="position: relative; background-color: #232326; color: #FFFFFF; overflow: hidden">
+<div class="m-close" style="display: grid; grid-template-columns: 1fr 1fr; min-height: 720px">
+<div class="m-pad" style="padding: 120px 48px 120px max(32px, calc((100vw - 1280px) / 2 + 32px)); display: flex; flex-direction: column; justify-content: center">
+<h2 class="wm rv" style="margin: 0; font-size: clamp(36px, 5.4vw, 84px)"><span style="color: #2C5BF0">Terimakasih</span><br><span style="color: #E3202A">Orang Baik</span></h2>
+<p class="rv" style="margin: 28px 0 0; max-width: 460px; font-size: 19px; line-height: 1.7; color: #D3D6DE">Berbagi adalah bentuk terbaik mensyukuri apa yang telah kita dapatkan.</p>
+<p class="rv" style="margin: 18px 0 0; max-width: 460px; font-size: 16px; line-height: 1.7; color: #A9AEBB">Karena keyakinan kami sangat sederhana, sejak hari itu aku dan kamu adalah <span class="asa rva">asa</span> bagi mereka.</p>
+</div>
+<div class="m-closeimg" style="position: relative; min-height: 720px">
+<img class="rvr" src="assets/img-09.jpg" alt="Tiga anak sekolah berangkulan menyeberangi Jembatan Merdeka" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 45%">
+</div>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer class="navy" style="color: #FFFFFF">
+<div style="max-width: 1200px; margin: 0 auto; padding: 64px 32px 40px; box-sizing: border-box">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 32px; align-items: flex-end">
+<div>
+<h2 style="margin: 0 0 18px; font-weight: 700; font-size: 30px; line-height: 1.2; max-width: 520px">Ikuti perjalanan kami melalui media sosial:</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 28px; font-size: 18px; font-weight: 600">
+<a href="https://instagram.com/kibarkan.asa" style="color: #FFFFFF; text-decoration: none; display: inline-flex; align-items: center; gap: 10px"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1" fill="#FFFFFF"></circle></svg>kibarkan.asa</a>
+<a href="https://twitter.com/KibarkanAsa" style="color: #FFFFFF; text-decoration: none; display: inline-flex; align-items: center; gap: 10px"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" aria-hidden="true"><path d="M4 4l16 16M20 4L4 20"></path></svg>KibarkanAsa</a>
+<span style="display: inline-flex; align-items: center; gap: 10px"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg>[EMAIL KONTAK]</span>
+</div>
+</div>
+<img src="assets/img-01.png" alt="Kibarkan Asa" style="height: 40px; width: auto; display: block">
+</div>
+<p style="margin: 48px 0 0; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.18); font-size: 13px; color: #C2C8D8">© 2026 Kibarkan Asa</p>
+</div>
+</footer>
+
+</div>
+
+
+</body>
+</html>
