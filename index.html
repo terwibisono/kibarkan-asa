@@ -35,6 +35,13 @@ a:focus-visible,.btn:focus-visible{outline:3px solid #F4E21C;outline-offset:3px}
 .asa{background:linear-gradient(#E3202A,#E3202A) 0 92%/100% 0.34em no-repeat;padding:0 .1em;margin:0 -.04em;font-weight:800}
 .qmark{font-family:'Archivo',sans-serif;font-stretch:125%;font-weight:900;font-size:160px;line-height:0.7;color:#E3202A;display:block;height:70px}
 .outline{color:transparent;-webkit-text-stroke:2px rgba(255,255,255,0.22)}
+.m-only{display:none}
+.navtoggle{display:none;align-items:center;justify-content:center;width:44px;height:44px;margin-right:-8px;padding:0;border:0;background:transparent;color:#FFFFFF;cursor:pointer}
+.navtoggle .ico-close{display:none}
+.navtoggle[aria-expanded="true"] .ico-open{display:none}
+.navtoggle[aria-expanded="true"] .ico-close{display:block}
+.soc{min-height:44px;padding:6px 0}
+section[id],.span[id]{scroll-margin-top:78px}
 @media (max-width:760px){
 .m-hide{display:none!important}
 .m-full{width:100%!important}
@@ -81,6 +88,16 @@ a:focus-visible,.btn:focus-visible{outline:3px solid #F4E21C;outline-offset:3px}
 .qmark{font-size:110px!important;height:48px!important}
 .m-close{grid-template-columns:1fr!important}
 .m-closeimg{min-height:520px!important;order:2}
+.m-only{display:inline}
+.navtoggle{display:inline-flex}
+.navlinks{display:none!important}
+.navlinks.open{display:flex!important;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch!important;gap:0!important;background:rgba(14,21,48,0.98);padding:6px 22px 14px;border-bottom:1px solid rgba(255,255,255,0.1);box-shadow:0 18px 40px rgba(0,0,0,.4)}
+.navlinks.open a.l{padding:14px 0;font-size:17px;border-bottom:1px solid rgba(255,255,255,0.08)}
+.navlinks.open a.l:last-child{border-bottom:0}
+.herohead{font-size:34px!important}
+.m-row h2.wm{font-size:36px!important}
+.wm-river{font-size:48px!important;left:14px!important}
+.cta-btn{width:100%;justify-content:center}
 }
 @media (prefers-reduced-motion:no-preference){
 @keyframes up{from{opacity:0;transform:translateY(32px)}to{opacity:1;transform:none}}
@@ -131,24 +148,26 @@ a:focus-visible,.btn:focus-visible{outline:3px solid #F4E21C;outline-offset:3px}
 </head>
 <body>
 
-<div style="font-family: 'Poppins', sans-serif; color: #1B1B1D; background: #0E1530; width: 100%; overflow: hidden">
+<div style="font-family: 'Poppins', sans-serif; color: #1B1B1D; background: #0E1530; width: 100%; overflow-x: clip">
 
 <!-- NAV -->
 <header style="position: sticky; top: 0; z-index: 50; background: rgba(14,21,48,0.86); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid rgba(255,255,255,0.08)">
 <div class="prog" aria-hidden="true"></div>
 <div class="nav" style="max-width: 1280px; margin: 0 auto; padding: 10px 32px; display: flex; align-items: center; justify-content: space-between; gap: 16px">
 <a href="#beranda" aria-label="Kibarkan Asa, beranda"><img src="assets/img-01.png" alt="Kibarkan Asa" style="height: 38px; width: auto; display: block"></a>
-<nav style="display: flex; align-items: center; gap: 28px; font-weight: 500; font-size: 15px">
-<a class="l m-hide" href="#tentang">Tentang</a>
-<a class="l m-hide" href="#awal">Awal mula</a>
-<a class="l m-hide" href="#jejak">Proyek</a>
-<a class="l m-hide" href="#cerita">Lapangan</a>
-<a class="l m-hide" href="#babo">Agroforestry</a>
-<a class="l m-hide" href="#tim">Tim</a>
+<nav id="navlinks" class="navlinks" aria-label="Navigasi utama" style="display: flex; align-items: center; gap: 28px; font-weight: 500; font-size: 15px">
+<a class="l" href="#tentang">Tentang</a>
+<a class="l" href="#awal">Awal mula</a>
+<a class="l" href="#jejak">Proyek</a>
+<a class="l" href="#cerita">Lapangan</a>
+<a class="l" href="#babo">Agroforestry</a>
+<a class="l" href="#tim">Tim</a>
 </nav>
+<button class="navtoggle" type="button" aria-controls="navlinks" aria-expanded="false" aria-label="Buka menu"><svg class="ico-open" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg><svg class="ico-close" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
 </div>
 </header>
 
+<main>
 <!-- HERO: kenalan dulu -->
 <section id="beranda" class="m-hero" style="position: relative; height: 820px; overflow: hidden; background: #0E1530; color: #FFFFFF">
 <div aria-hidden="true" style="position: absolute; inset: 0; background: radial-gradient(45% 50% at 12% 110%, rgba(150,16,28,0.9) 0%, rgba(150,16,28,0) 72%), linear-gradient(180deg, #141C36 0%, #0E1530 100%)"></div>
@@ -161,10 +180,13 @@ a:focus-visible,.btn:focus-visible{outline:3px solid #F4E21C;outline-offset:3px}
 <div class="in m-cap" style="--d: 1.4s; position: absolute; right: 32px; bottom: 36px; display: inline-block; background: #1F4FD8; padding: 8px 20px; transform: skewX(-12deg)"><span style="display: inline-block; transform: skewX(12deg); font-size: 15px; font-weight: 600">Warga Desa Sipitu Huta</span></div>
 <div class="m-b28 m-sec" style="position: absolute; left: 0; right: 0; bottom: 96px; max-width: 1280px; margin: 0 auto; padding: 0 32px; box-sizing: border-box">
 <p class="in" style="--d: .5s; margin: 0 0 16px; font-size: 17px; font-weight: 500; color: #D3D8E6">Komunitas sosial di Sumatera Utara, sejak 2019</p>
-<h1 class="wm" aria-label="Kibarkan Asa" style="margin: 0; font-size: clamp(40px, 8.6vw, 128px)"><span aria-hidden="true"><span class="line"><span class="ch" style="--i: 0; color: #FFFFFF">K</span><span class="ch" style="--i: 1; color: #FFFFFF">I</span><span class="ch" style="--i: 2; color: #FFFFFF">B</span><span class="ch" style="--i: 3; color: #FFFFFF">A</span><span class="ch" style="--i: 4; color: #FFFFFF">R</span><span class="ch" style="--i: 5; color: #FFFFFF">K</span><span class="ch" style="--i: 6; color: #FFFFFF">A</span><span class="ch" style="--i: 7; color: #FFFFFF">N</span></span><span class="line"><span class="ch" style="--i: 8; color: #E3202A">A</span><span class="ch" style="--i: 9; color: #E3202A">S</span><span class="ch" style="--i: 10; color: #E3202A">A</span></span></span></h1>
+<h1 class="wm herohead" aria-label="Kibarkan Asa" style="margin: 0; font-size: clamp(40px, 8.6vw, 128px)"><span aria-hidden="true"><span class="line"><span class="ch" style="--i: 0; color: #FFFFFF">K</span><span class="ch" style="--i: 1; color: #FFFFFF">I</span><span class="ch" style="--i: 2; color: #FFFFFF">B</span><span class="ch" style="--i: 3; color: #FFFFFF">A</span><span class="ch" style="--i: 4; color: #FFFFFF">R</span><span class="ch" style="--i: 5; color: #FFFFFF">K</span><span class="ch" style="--i: 6; color: #FFFFFF">A</span><span class="ch" style="--i: 7; color: #FFFFFF">N</span></span><span class="line"><span class="ch" style="--i: 8; color: #E3202A">A</span><span class="ch" style="--i: 9; color: #E3202A">S</span><span class="ch" style="--i: 10; color: #E3202A">A</span></span></span></h1>
 <p class="in" style="--d: 1.3s; margin: 24px 0 0; max-width: 440px; font-size: 20px; line-height: 1.5; font-weight: 600">“Karena setiap dari kita adalah <span class="asa hl">asa</span> bagi mereka yang membutuhkan.”</p>
 <p class="in" style="--d: 1.45s; margin: 12px 0 28px; max-width: 440px; font-size: 16px; line-height: 1.65; color: #C9CFDE">Memiliki tekad untuk dapat menyelesaikan masalah sosial di sekitar Sumatera Utara, seperti pendidikan, kesehatan, dan infrastruktur.</p>
-<a class="btn in" href="#tentang" style="--d: 1.6s; background: rgba(255,255,255,0.08); color: #FFFFFF; border: 1.5px solid rgba(255,255,255,0.6)">Kenali kami <svg class="bob" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.5" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></a>
+<div class="in" style="--d: 1.6s; display: flex; flex-wrap: wrap; gap: 12px">
+<a class="btn" href="#tentang" style="background: rgba(255,255,255,0.08); color: #FFFFFF; border: 1.5px solid rgba(255,255,255,0.6)">Kenali kami <svg class="bob" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.5" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></a>
+<a class="btn" href="#terlibat" style="background: #E3202A; color: #FFFFFF; border: 1.5px solid #E3202A">Ikut terlibat</a>
+</div>
 </div>
 </section>
 
@@ -237,7 +259,7 @@ a:focus-visible,.btn:focus-visible{outline:3px solid #F4E21C;outline-offset:3px}
 <div style="position: relative; margin-top: 64px; overflow: hidden">
 <img class="rvx m-h300" src="assets/img-05.jpg" alt="Warga menunggu di atas rakit bambu di tepi Sungai Sei Ular" style="width: 100%; height: 600px; object-fit: cover; object-position: center 40%; display: block">
 <div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(18,18,22,0) 55%, #121216 100%)"></div>
-<div class="wm sx outline" aria-hidden="true" style="position: absolute; left: 0; bottom: 10px; white-space: nowrap; font-size: clamp(64px, 11vw, 170px); -webkit-text-stroke: 2px rgba(255,255,255,0.5)">Sungai Sei Ular · Sungai Sei Ular</div>
+<div class="wm sx outline wm-river" aria-hidden="true" style="position: absolute; left: 0; bottom: 10px; white-space: nowrap; font-size: clamp(64px, 11vw, 170px); -webkit-text-stroke: 2px rgba(255,255,255,0.5)"><span class="m-hide">Sungai Sei Ular · Sungai Sei Ular</span><span class="m-only">Sei Ular</span></div>
 </div>
 <div class="m-sec" style="max-width: 1200px; margin: 0 auto; padding: 24px 32px 0; box-sizing: border-box">
 <p class="rv" style="margin: 0 0 28px; font-size: 22px; font-weight: 600; max-width: 760px; line-height: 1.45">Kedua desa, Desa Bandar Kuala dan Desa Manggis, dipisahkan oleh Sungai Sei Ular selebar 100 m.</p>
@@ -261,7 +283,7 @@ a:focus-visible,.btn:focus-visible{outline:3px solid #F4E21C;outline-offset:3px}
 
 <div class="m-1col" style="display: grid; grid-template-columns: 1fr 1fr; gap: 56px; margin-top: 104px">
 <blockquote class="rv" style="margin: 0"><span class="qmark" aria-hidden="true">“</span><p style="margin: 0; font-size: clamp(24px, 2.6vw, 34px); font-weight: 700; line-height: 1.3">Rakit sungai ini satu-satunya akses untuk anak-anak kami bersekolah.</p><footer style="margin-top: 16px; font-size: 15px; color: #C9CDD6">Amsyari Damanik, warga dusun</footer></blockquote>
-<blockquote class="rv" style="margin: 0"><span class="qmark" aria-hidden="true" style="color: #2C5BF0">“</span><p style="margin: 0; font-size: clamp(24px, 2.6vw, 34px); font-weight: 700; line-height: 1.3">Kalau hujan deras air sungai naik, baiknya anak-anak kami di rumah saja terpaksa.</p><footer style="margin-top: 16px; font-size: 15px; color: #C9CDD6">Zulkifli Barus, Kepala Dusun 3 Desa Manggis</footer></blockquote>
+<blockquote class="rv" style="margin: 0"><span class="qmark" aria-hidden="true">“</span><p style="margin: 0; font-size: clamp(24px, 2.6vw, 34px); font-weight: 700; line-height: 1.3">Kalau hujan deras air sungai naik, baiknya anak-anak kami di rumah saja terpaksa.</p><footer style="margin-top: 16px; font-size: 15px; color: #C9CDD6">Zulkifli Barus, Kepala Dusun 3 Desa Manggis</footer></blockquote>
 </div>
 </div>
 
@@ -487,10 +509,10 @@ a:focus-visible,.btn:focus-visible{outline:3px solid #F4E21C;outline-offset:3px}
 </div>
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 14px; margin-top: 72px">
-<div class="rv" style="background: rgba(255,255,255,0.06); border-left: 4px solid #F28C28; padding: 18px 20px"><div style="font-size: 32px; font-weight: 800; line-height: 1">± <span class="count" style="--to: 100"><span class="num">100</span></span> m</div><div style="font-size: 14px; color: #C9CFDE; margin-top: 6px">lebar Sungai Pantai Buaya</div></div>
-<div class="rv" style="background: rgba(255,255,255,0.06); border-left: 4px solid #F28C28; padding: 18px 20px"><div style="font-size: 32px; font-weight: 800; line-height: 1">2006</div><div style="font-size: 14px; color: #C9CFDE; margin-top: 6px">jembatan lama hilang diterjang banjir bandang</div></div>
-<div class="rv" style="background: rgba(255,255,255,0.06); border-left: 4px solid #F28C28; padding: 18px 20px"><div style="font-size: 32px; font-weight: 800; line-height: 1"><span class="count" style="--to: 100"><span class="num">100</span></span> KK</div><div style="font-size: 14px; color: #C9CFDE; margin-top: 6px">warga di daratan seberang</div></div>
-<div class="rv" style="background: rgba(255,255,255,0.06); border-left: 4px solid #F28C28; padding: 18px 20px"><div style="font-size: 32px; font-weight: 800; line-height: 1">± <span class="count" style="--to: 40"><span class="num">40</span></span></div><div style="font-size: 14px; color: #C9CFDE; margin-top: 6px">siswa Sekolah Alam Leuser</div></div>
+<div class="rv" style="background: rgba(255,255,255,0.05); border-top: 2px solid rgba(255,255,255,0.22); padding: 18px 20px"><div style="font-size: 32px; font-weight: 800; line-height: 1">± <span class="count" style="--to: 100"><span class="num">100</span></span> m</div><div style="font-size: 14px; color: #C9CFDE; margin-top: 6px">lebar Sungai Pantai Buaya</div></div>
+<div class="rv" style="background: rgba(255,255,255,0.05); border-top: 2px solid rgba(255,255,255,0.22); padding: 18px 20px"><div style="font-size: 32px; font-weight: 800; line-height: 1">2006</div><div style="font-size: 14px; color: #C9CFDE; margin-top: 6px">jembatan lama hilang diterjang banjir bandang</div></div>
+<div class="rv" style="background: rgba(255,255,255,0.05); border-top: 2px solid rgba(255,255,255,0.22); padding: 18px 20px"><div style="font-size: 32px; font-weight: 800; line-height: 1"><span class="count" style="--to: 100"><span class="num">100</span></span> KK</div><div style="font-size: 14px; color: #C9CFDE; margin-top: 6px">warga di daratan seberang</div></div>
+<div class="rv" style="background: rgba(255,255,255,0.05); border-top: 2px solid rgba(255,255,255,0.22); padding: 18px 20px"><div style="font-size: 32px; font-weight: 800; line-height: 1">± <span class="count" style="--to: 40"><span class="num">40</span></span></div><div style="font-size: 14px; color: #C9CFDE; margin-top: 6px">siswa Sekolah Alam Leuser</div></div>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 40px; margin-top: 64px">
 <div style="flex: 1 1 420px; min-width: 0">
@@ -731,21 +753,21 @@ a:focus-visible,.btn:focus-visible{outline:3px solid #F4E21C;outline-offset:3px}
 <div class="rv" style="display: flex; flex-direction: column">
 <div style="position: relative; overflow: hidden">
 <img class="rvx" src="assets/img-35.jpg" alt="Relawan Kibarkan Asa membentangkan spanduk di Jembatan Harapan" style="width: 100%; height: 300px; object-fit: cover; display: block">
-<div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(227,32,42,0) 45%, rgba(227,32,42,0.92) 100%)"></div>
+<div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(96,8,14,0) 28%, rgba(96,8,14,0.78) 70%, rgba(96,8,14,0.96) 100%)"></div>
 <div class="wm" style="position: absolute; left: 22px; bottom: 18px; font-size: 36px; color: #FFFFFF">VolunTeam</div>
 </div>
 <p style="margin: 18px 0 12px; font-size: 16px; line-height: 1.65; color: #3A3A3E; flex-grow: 1">Program volunteer untuk menggerakkan jiwa sosial di kalangan karyawan, sekaligus sarana memperluas jaringan komunitas. #AyoJadiOrangBaik</p>
-<a href="#terlibat" style="font-weight: 700; font-size: 16px">Daftar relawan</a>
+<a class="btn cta-btn" href="https://instagram.com/kibarkan.asa" target="_blank" rel="noopener" aria-label="Daftar relawan lewat Instagram Kibarkan Asa" style="align-self: flex-start; background: #E3202A; color: #FFFFFF; border: 1.5px solid #E3202A; margin-top: 6px">Daftar relawan</a>
 </div>
 
 <div class="rv" style="display: flex; flex-direction: column">
 <div style="position: relative; overflow: hidden">
 <img class="rvx" src="assets/img-36.jpg" alt="Tim teknis mengukur titik tiang utama jembatan" style="width: 100%; height: 300px; object-fit: cover; display: block">
-<div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(227,32,42,0) 45%, rgba(227,32,42,0.92) 100%)"></div>
+<div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(96,8,14,0) 28%, rgba(96,8,14,0.78) 70%, rgba(96,8,14,0.96) 100%)"></div>
 <div class="wm" style="position: absolute; left: 22px; bottom: 18px; font-size: 36px; color: #FFFFFF">Jadi mitra</div>
 </div>
-<p style="margin: 18px 0 12px; font-size: 16px; line-height: 1.65; color: #3A3A3E; flex-grow: 1">Menjadi partner BUMN, terutama Telkom, dalam menjalankan program sosial melalui program Volunteam.</p>
-<a href="#terlibat" style="font-weight: 700; font-size: 16px">Ajak kolaborasi</a>
+<p style="margin: 18px 0 12px; font-size: 16px; line-height: 1.65; color: #3A3A3E; flex-grow: 1">Menjadi partner BUMN, terutama Telkom, dalam menjalankan program sosial melalui program VolunTeam.</p>
+<a class="btn cta-btn" href="https://instagram.com/kibarkan.asa" target="_blank" rel="noopener" aria-label="Ajak kolaborasi lewat Instagram Kibarkan Asa" style="align-self: flex-start; background: #E3202A; color: #FFFFFF; border: 1.5px solid #E3202A; margin-top: 6px">Ajak kolaborasi</a>
 </div>
 
 </div>
@@ -762,7 +784,7 @@ a:focus-visible,.btn:focus-visible{outline:3px solid #F4E21C;outline-offset:3px}
 <section class="hatch" style="position: relative; background-color: #232326; color: #FFFFFF; overflow: hidden">
 <div class="m-close" style="display: grid; grid-template-columns: 1fr 1fr; min-height: 720px">
 <div class="m-pad" style="padding: 120px 48px 120px max(32px, calc((100vw - 1280px) / 2 + 32px)); display: flex; flex-direction: column; justify-content: center">
-<h2 class="wm rv" style="margin: 0; font-size: clamp(36px, 5.4vw, 84px)"><span style="color: #2C5BF0">Terimakasih</span><br><span style="color: #E3202A">Orang Baik</span></h2>
+<h2 class="wm rv" style="margin: 0; font-size: clamp(36px, 5.4vw, 84px)"><span style="color: #2C5BF0">Terima kasih</span><br><span style="color: #E3202A">Orang Baik</span></h2>
 <p class="rv" style="margin: 28px 0 0; max-width: 460px; font-size: 19px; line-height: 1.7; color: #D3D6DE">Berbagi adalah bentuk terbaik mensyukuri apa yang telah kita dapatkan.</p>
 <p class="rv" style="margin: 18px 0 0; max-width: 460px; font-size: 16px; line-height: 1.7; color: #A9AEBB">Karena keyakinan kami sangat sederhana, sejak hari itu aku dan kamu adalah <span class="asa rva">asa</span> bagi mereka.</p>
 </div>
@@ -772,6 +794,8 @@ a:focus-visible,.btn:focus-visible{outline:3px solid #F4E21C;outline-offset:3px}
 </div>
 </section>
 
+</main>
+
 <!-- FOOTER -->
 <footer class="navy" style="color: #FFFFFF">
 <div style="max-width: 1200px; margin: 0 auto; padding: 64px 32px 40px; box-sizing: border-box">
@@ -779,8 +803,8 @@ a:focus-visible,.btn:focus-visible{outline:3px solid #F4E21C;outline-offset:3px}
 <div>
 <h2 style="margin: 0 0 18px; font-weight: 700; font-size: 30px; line-height: 1.2; max-width: 520px">Ikuti perjalanan kami melalui media sosial:</h2>
 <div style="display: flex; flex-wrap: wrap; gap: 28px; font-size: 18px; font-weight: 600">
-<a href="https://instagram.com/kibarkan.asa" style="color: #FFFFFF; text-decoration: none; display: inline-flex; align-items: center; gap: 10px"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1" fill="#FFFFFF"></circle></svg>kibarkan.asa</a>
-<a href="https://twitter.com/KibarkanAsa" style="color: #FFFFFF; text-decoration: none; display: inline-flex; align-items: center; gap: 10px"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" aria-hidden="true"><path d="M4 4l16 16M20 4L4 20"></path></svg>KibarkanAsa</a>
+<a class="soc" href="https://instagram.com/kibarkan.asa" style="color: #FFFFFF; text-decoration: none; display: inline-flex; align-items: center; gap: 10px"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1" fill="#FFFFFF"></circle></svg>kibarkan.asa</a>
+<a class="soc" href="https://twitter.com/KibarkanAsa" style="color: #FFFFFF; text-decoration: none; display: inline-flex; align-items: center; gap: 10px"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" aria-hidden="true"><path d="M4 4l16 16M20 4L4 20"></path></svg>KibarkanAsa</a>
 <span style="display: inline-flex; align-items: center; gap: 10px"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg>[EMAIL KONTAK]</span>
 </div>
 </div>
@@ -792,6 +816,10 @@ a:focus-visible,.btn:focus-visible{outline:3px solid #F4E21C;outline-offset:3px}
 
 </div>
 
+
+<script>
+(function(){var b=document.querySelector('.navtoggle'),n=document.getElementById('navlinks');if(!b||!n)return;function set(o){n.classList.toggle('open',!!o);b.setAttribute('aria-expanded',o?'true':'false');b.setAttribute('aria-label',o?'Tutup menu':'Buka menu');}b.addEventListener('click',function(){set(!n.classList.contains('open'));});n.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('a'))set(false);});document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false);});})();
+</script>
 
 <!-- REVISI: tanda draft — hapus blok ini saat promosi ke main -->
 <div style="position:fixed; left:14px; bottom:14px; z-index:9999; background:#111114; color:#FFFFFF; font-family:'Poppins',sans-serif; font-size:11px; font-weight:600; letter-spacing:.08em; text-transform:uppercase; padding:7px 12px; border-radius:999px; box-shadow:0 4px 18px rgba(0,0,0,.35); pointer-events:none">Revisi &middot; draft, bukan live</div>
